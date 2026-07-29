@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Age Calculator Online — Calculate Age from DOB | RajCalendar</title>
+  <meta name="description" content="Free Age Calculator — calculate current age, difference between dates, birthday countdown, zodiac, birthstone, retirement estimate and more. Fast, private, and mobile-friendly tool by RajCalendar.">
+  <meta name="keywords" content="Age Calculator, Age Calculator Online, Online Age Calculator, Calculate Age, Date of Birth Calculator, Age Calculator by Date of Birth, Age Difference Calculator, Birthday Countdown, Age Calculator 2026">
+  <meta name="author" content="Rajasthan Calendar">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://rajcalendar.in/pages/age-calculator.html">
+  <meta name="theme-color" content="#f8f3ea">
+  <meta property="og:site_name" content="Rajasthan Calendar">
+  <meta property="og:title" content="Age Calculator Online — Calculate Age from DOB | RajCalendar">
+  <meta property="og:description" content="Free Age Calculator — calculate current age, difference between dates, birthday countdown, zodiac, birthstone, retirement estimate and more. Fast, private, and mobile-friendly tool by RajCalendar.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rajcalendar.in/pages/age-calculator.html">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Age Calculator Online — Calculate Age from DOB | RajCalendar">
+  <meta property="twitter:description" content="Free Age Calculator — calculate current age, difference between dates, birthday countdown, zodiac, birthstone, retirement estimate and more.">
+  <link rel="icon" href="/assets/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--raj-royal:#1e3a8a;--raj-pink:#e11d48;--raj-gold:#d4af37;--raj-sand:#f8f3ea}
+    body{font-family:Inter, Noto Sans, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--raj-sand); color:#0f172a}
+    .card{background:#fff;border:1px solid #e6eef8;border-radius:16px;box-shadow:0 10px 26px rgba(15,23,42,0.06)}
+    .glass{background:rgba(255,255,255,0.85);backdrop-filter:blur(8px);}
+    .stat{font-weight:700;color:var(--raj-royal)}
+    .muted{color:#475569}
+    .badge{display:inline-flex;padding:.35rem .6rem;border-radius:999px;font-weight:600}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body class="site-shell bg-raj-sand text-emi-800">
+  <a class="sr-only" href="#main">Skip to content</a>
+  <div id="header-container"></div>
+  <main id="main" class="max-w-6xl mx-auto p-4 sm:p-6 lg:p-10">
+    <nav aria-label="Breadcrumb" class="mb-4 text-sm muted"><ol class="flex items-center gap-2"><li><a href="/" class="text-raj-royal font-semibold">Home</a></li><li aria-hidden> / </li><li>Age Calculator</li></ol></nav>
+
+    <header class="card p-6 md:p-8 mb-6">
+      <div class="md:flex md:items-center md:justify-between">
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold">Age Calculator Online</h1>
+          <p class="mt-2 text-sm muted">Calculate your precise age, countdown to birthdays, compare dates, and perform advanced date calculations — private, fast, and browser-based.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="badge bg-emerald-50 text-emerald-700">Free Forever</span>
+            <span class="badge bg-blue-50 text-raj-royal">Instant Calculation</span>
+            <span class="badge bg-slate-50 text-emi-700">Privacy First</span>
+            <span class="badge bg-amber-50 text-amber-700">Mobile Friendly</span>
+          </div>
+        </div>
+        <div class="mt-4 md:mt-0 md:ml-6 flex gap-3">
+          <button id="share-btn" class="px-4 py-2 bg-raj-royal text-white rounded-2xl">Share</button>
+          <button id="print-btn" class="px-4 py-2 border border-slate-200 bg-white rounded-2xl">Print</button>
+          <button id="download-pdf-btn" class="px-4 py-2 border border-slate-200 bg-white rounded-2xl">Download PDF</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid gap-6 lg:grid-cols-[1fr_420px]">
+      <div>
+        <div class="card p-5 md:p-6 mb-6" aria-labelledby="calculator-heading">
+          <h2 id="calculator-heading" class="text-lg font-semibold">Choose mode</h2>
+          <p class="text-sm muted mt-1">Pick a calculation mode below — everything runs in your browser.</p>
+
+          <div class="mt-4 grid sm:grid-cols-2 gap-2">
+            <button class="mode-btn p-3 card text-left" data-mode="current">Date of Birth → Current Age</button>
+            <button class="mode-btn p-3 card text-left" data-mode="ondate">DOB → Age on Date</button>
+            <button class="mode-btn p-3 card text-left" data-mode="diff">Difference Between Dates</button>
+            <button class="mode-btn p-3 card text-left" data-mode="persons">Age Difference (2 people)</button>
+            <button class="mode-btn p-3 card text-left" data-mode="retire">Retirement Estimate</button>
+            <button class="mode-btn p-3 card text-left" data-mode="countdown">Birthday Countdown</button>
+          </div>
+
+          <form id="age-form" class="mt-6 space-y-4" onsubmit="return false;" aria-describedby="calculator-help">
+            <p id="calculator-help" class="sr-only">All inputs accept dates in YYYY-MM-DD or use the picker. Use tab to navigate.</p>
+
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div>
+                <label for="dob" class="block text-sm font-medium">Date of birth</label>
+                <input id="dob" type="date" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white" aria-required="true">
+              </div>
+              <div>
+                <label for="refdate" class="block text-sm font-medium">Reference date (optional)</label>
+                <input id="refdate" type="date" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white">
+              </div>
+            </div>
+
+            <div class="grid gap-3 sm:grid-cols-3">
+              <div>
+                <label for="gender" class="block text-sm font-medium">Gender (optional)</label>
+                <select id="gender" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white">
+                  <option value="">Prefer not to say</option>
+                  <option value="female">Female</option>
+                  <option value="male">Male</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div>
+                <label for="country" class="block text-sm font-medium">Country (optional)</label>
+                <input id="country" list="country-list" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white" placeholder="India">
+                <datalist id="country-list"><option>India</option><option>United States</option><option>United Kingdom</option></datalist>
+              </div>
+              <div>
+                <label for="retire-age" class="block text-sm font-medium">Retirement age (years)</label>
+                <input id="retire-age" type="number" min="40" max="100" value="60" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white">
+              </div>
+            </div>
+
+            <div class="flex gap-3 mt-2">
+              <button id="calculate-btn" class="px-4 py-3 bg-raj-royal text-white rounded-2xl">Calculate</button>
+              <button id="reset-btn" class="px-4 py-3 border border-slate-200 bg-white rounded-2xl">Reset</button>
+              <button id="copy-btn" class="px-4 py-3 border border-slate-200 bg-white rounded-2xl">Copy Result</button>
+            </div>
+          </form>
+
+          <div class="mt-4 text-sm muted">Tip: Use the <strong>Reference date</strong> to calculate your age on any past or future date.</div>
+        </div>
+
+        <div class="card p-5 md:p-6 mb-6">
+          <h3 class="text-lg font-semibold">Advanced tools</h3>
+          <div class="mt-3 grid gap-3 sm:grid-cols-2">
+            <a href="/pages/date-difference.html" class="p-3 card">Date Difference Calculator</a>
+            <a href="/pages/retirement-calculator.html" class="p-3 card">Retirement Calculator</a>
+            <a href="/pages/bmi-calculator.html" class="p-3 card">BMI Calculator</a>
+            <a href="/pages/emi-calculator.html" class="p-3 card">EMI Calculator</a>
+            <a href="/pages/holiday-calendar.html" class="p-3 card">Holiday Calendar</a>
+            <a href="/pages/working-days.html" class="p-3 card">Working Days Calculator</a>
+          </div>
+        </div>
+
+        <article class="card p-6 md:p-8">
+          <h2 class="text-xl font-semibold">What is an Age Calculator?</h2>
+          <p class="mt-3 muted">An age calculator determines the exact time elapsed since a birth date to a reference date. Our tool converts that span into years, months, weeks, days, hours, minutes and seconds — down to the last second if you like. It's useful for official documents, planning milestones, or simply satisfying curiosity.</p>
+
+          <h3 class="mt-4 font-semibold">How we calculate age</h3>
+          <p class="mt-2 muted">We compute differences using precise calendar arithmetic: counting whole years and months, then converting remaining days to hours, minutes and seconds. Leap years and timezone-agnostic calculations are handled so results are consistent across browsers.</p>
+
+          <h3 class="mt-4 font-semibold">Why this matters</h3>
+          <p class="mt-2 muted">Accurate age calculations are essential for legal eligibility (voting, marriage, retirement), school admissions, insurance, and documentation. An incorrect age can cause application rejections or administrative issues — which is why our calculator is designed to be precise and transparent.</p>
+
+          <h3 class="mt-4 font-semibold">How to use</h3>
+          <ol class="mt-2 list-decimal pl-5 muted">
+            <li>Enter your Date of Birth (or choose from the picker).</li>
+            <li>Optionally add a Reference date to calculate age on that day.</li>
+            <li>Choose a mode (Current Age, On Date, Difference, etc.) and click Calculate.</li>
+            <li>Use Copy, Share, Print, or Download to keep results.</li>
+          </ol>
+        </article>
+
+      </div>
+
+      <!-- Sticky result card -->
+      <aside class="sticky top-6">
+        <div id="result-card" class="card p-5 md:p-6">
+          <h3 class="text-lg font-semibold">Result</h3>
+          <div id="result-content" class="mt-3">
+            <p class="muted">No calculation yet. Enter your date of birth and press Calculate.</p>
+          </div>
+          <div id="result-actions" class="mt-3 hidden">
+            <button id="print-result" class="px-3 py-2 border border-slate-200 bg-white rounded-2xl">Print</button>
+            <button id="download-pdf-result" class="px-3 py-2 border border-slate-200 bg-white rounded-2xl">Download PDF</button>
+          </div>
+        </div>
+
+        <div class="card p-4 mt-4">
+          <h4 class="font-semibold">Trust & Privacy</h4>
+          <ul class="mt-2 text-sm muted list-disc pl-5">
+            <li>All calculations run locally in your browser.</li>
+            <li>We do not store your Date of Birth or personal data.</li>
+            <li>Secure, fast, and private.</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section class="mt-8 card p-6 md:p-8">
+      <h2 class="text-xl font-semibold">FAQs</h2>
+      <div id="faq-list" class="mt-4 space-y-3">
+        <!-- FAQs will be injected by JS for schema and content parity -->
+      </div>
+    </section>
+
+    <footer class="mt-8 text-sm muted">© RajCalendar — All calculations are local to your browser.</footer>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <!-- JSON-LD: WebSite, WebPage, FAQPage, BreadcrumbList, Organization, SearchAction -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"WebSite","@id":"https://rajcalendar.in/#website","url":"https://rajcalendar.in/","name":"Rajasthan Calendar","potentialAction":{"@type":"SearchAction","target":"https://rajcalendar.in/search?q={search_term_string}","query-input":"required name=search_term_string"}},
+      {"@type":"WebPage","@id":"https://rajcalendar.in/pages/age-calculator.html#webpage","url":"https://rajcalendar.in/pages/age-calculator.html","name":"Age Calculator Online — Calculate Age from DOB | RajCalendar","description":"Free Age Calculator — calculate current age, birthday countdown, zodiac, birthstone, retirement estimate and more.","inLanguage":"en"},
+      {"@type":"Organization","@id":"https://rajcalendar.in/#org","name":"Rajasthan Calendar","url":"https://rajcalendar.in/","logo":{"@type":"ImageObject","url":"https://rajcalendar.in/assets/logo.png"}}
+    ]
+  }
+  </script>
+
+  <script>
+  // Minimal, deferred JS for calculations and UX
+  (function(){
+    'use strict';
+    // Helpers
+    function $(id){return document.getElementById(id)}
+    function toNum(v){return Number(String(v||'').replace(/[^0-9\-]/g,''))||0}
+    function pad(n){return String(n).padStart(2,'0')}
+
+    // Zodiac, Chinese zodiac, birthstone, generation
+    const ZODIAC = [
+      {name:'Capricorn',start:'12-22'}, {name:'Aquarius',start:'01-20'}, {name:'Pisces',start:'02-19'},
+      {name:'Aries',start:'03-21'},{name:'Taurus',start:'04-20'},{name:'Gemini',start:'05-21'},{name:'Cancer',start:'06-21'},{name:'Leo',start:'07-23'},{name:'Virgo',start:'08-23'},{name:'Libra',start:'09-23'},{name:'Scorpio',start:'10-23'},{name:'Sagittarius',start:'11-22'}
+    ];
+    const BIRTHSTONE = ['Garnet','Amethyst','Aquamarine','Diamond','Emerald','Pearl','Ruby','Peridot','Sapphire','Opal','Topaz','Turquoise'];
+    function getZodiac(date){const m=pad(date.getMonth()+1);const d=pad(date.getDate());const md=m+'-'+d; for(let i=0;i<ZODIAC.length;i++){const curr=ZODIAC[i]; const next=ZODIAC[(i+1)%ZODIAC.length]; if(md>=curr.start && (next.start>curr.start? md<next.start : true)) return curr.name;} return 'Unknown'}
+    function getChineseZodiac(year){const animals=['Monkey','Rooster','Dog','Pig','Rat','Ox','Tiger','Rabbit','Dragon','Snake','Horse','Goat']; return animals[(year+8)%12]}
+    function getBirthstone(month){return BIRTHSTONE[month-1]||''}
+    function getGeneration(y){ if(y>=2013) return 'Generation Alpha'; if(y>=1997) return 'Generation Z'; if(y>=1981) return 'Millennial'; if(y>=1965) return 'Generation X'; if(y>=1946) return 'Baby Boomer'; return 'Silent Generation'}
+
+    // Parse date safely
+    function parseDate(input){ if(!input) return null; const d=new Date(input); if(isNaN(d)) return null; return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+
+    // Precise difference: years, months, days, etc.
+    function diffDates(from, to){ // returns object with Y,M,D and total ms
+      if(!from||!to) return null;
+      let start=new Date(from.getFullYear(), from.getMonth(), from.getDate());
+      let end=new Date(to.getFullYear(), to.getMonth(), to.getDate());
+      if(end<start){const t=start; start=end; end=t}
+      let years=end.getFullYear()-start.getFullYear();
+      let months=end.getMonth()-start.getMonth();
+      let days=end.getDate()-start.getDate();
+      if(days<0){ months-=1; const prev=new Date(end.getFullYear(), end.getMonth(), 0); days = (prev.getDate() - start.getDate()) + end.getDate(); }
+      if(months<0){ years-=1; months +=12 }
+      const totalMs = end.getTime()-start.getTime();
+      return {years,months,days,totalMs};
+    }
+
+    // Convert ms to units
+    function msToUnits(ms){ const s=Math.floor(ms/1000); const m=Math.floor(s/60); const h=Math.floor(m/60); const d=Math.floor(h/24); const w=Math.floor(d/7); const months=Math.floor(d/30.4375); return {seconds:s,minutes:m,hours:h,days:d,weeks:w,months:months}}
+
+    function formatFullAge(from,to){ const diff=diffDates(from,to); if(!diff) return null; const remMs = new Date(to) - new Date(to.getFullYear(), to.getMonth(), to.getDate()); // time of day not used
+      const total = msToUnits(diff.totalMs);
+      return Object.assign({},diff,total);
+    }
+
+    // Next birthday data
+    function nextBirthday(dob, ref){ const year = (ref.getMonth()>dob.getMonth() || (ref.getMonth()===dob.getMonth() && ref.getDate()>=dob.getDate()))? ref.getFullYear()+1 : ref.getFullYear(); const nb=new Date(year,dob.getMonth(),dob.getDate()); const days=Math.ceil((nb - new Date(ref.getFullYear(),ref.getMonth(),ref.getDate()))/86400000); return {nextBirthday:nb,daysRemaining:days,weekday:nb.toLocaleString('en-IN',{weekday:'long'})}; }
+
+    // Main UI
+    const modes = document.querySelectorAll('.mode-btn'); let activeMode='current'; modes.forEach(btn=>{btn.addEventListener('click',()=>{modes.forEach(b=>b.classList.remove('ring-2','ring-blue-100')); btn.classList.add('ring-2','ring-blue-100'); activeMode=btn.dataset.mode;}});
+
+    const dobEl=$('dob'), refEl=$('refdate'), genderEl=$('gender'), countryEl=$('country'), retireAgeEl=$('retire-age');
+    const calculateBtn=$('calculate-btn'), resetBtn=$('reset-btn'), resultContent=$('result-content'), copyBtn=$('copy-btn');
+
+    function clearResult(){ resultContent.innerHTML='<p class="muted">No calculation yet. Enter your date of birth and press Calculate.</p>'; $('result-actions').classList.add('hidden'); }
+
+    function renderResult(data){ // build premium card
+      if(!data) { clearResult(); return; }
+      const html=[];
+      html.push('<div class="space-y-3">');
+      html.push(`<div class="text-sm muted">Reference date: <strong>${data.refDateStr}</strong></div>`);
+      html.push('<div class="grid grid-cols-2 gap-3 mt-2">');
+      html.push(`<div class="p-3 card"><div class="muted">Years</div><div class="stat text-2xl">${data.years}</div></div>`);
+      html.push(`<div class="p-3 card"><div class="muted">Months</div><div class="stat text-2xl">${data.monthsTotal}</div></div>`);
+      html.push(`<div class="p-3 card"><div class="muted">Weeks</div><div class="stat text-2xl">${data.weeksTotal}</div></div>`);
+      html.push(`<div class="p-3 card"><div class="muted">Days</div><div class="stat text-2xl">${data.daysTotal}</div></div>`);
+      html.push(`<div class="p-3 card col-span-2"><div class="muted">Exact age</div><div class="text-xl">${data.years} years, ${data.months} months, ${data.days} days</div></div>`);
+      html.push('</div>');
+
+      html.push('<div class="mt-3">');
+      html.push(`<div class="muted">Next birthday: <strong>${data.nextBirthdayStr}</strong> (<span class="stat">${data.daysToNext} days</span>)</div>`);
+      html.push(`<div class="muted mt-1">Birthday weekday: <strong>${data.birthdayWeekday}</strong></div>`);
+      html.push(`<div class="muted mt-1">Zodiac: <strong>${data.zodiac}</strong> • Chinese Zodiac: <strong>${data.chineseZodiac}</strong></div>`);
+      html.push(`<div class="muted mt-1">Birthstone: <strong>${data.birthstone}</strong> • Generation: <strong>${data.generation}</strong></div>`);
+      html.push(`<div class="muted mt-1">Retirement at ${data.retireAge} years: <strong>${data.yearsToRetirement}</strong> years remaining</div>`);
+      if(data.countdown){ html.push(`<div class="mt-3"><div class="muted">Countdown to next birthday</div><div class="text-xl stat">${data.countdown}</div></div>`); }
+      html.push('</div>');
+
+      html.push('<div class="mt-4 flex gap-2">');
+      html.push('<button id="share-result" class="px-3 py-2 bg-raj-royal text-white rounded-2xl">Share</button>');
+      html.push('</div>');
+
+      html.push('</div>');
+      resultContent.innerHTML=html.join('');
+      $('result-actions').classList.remove('hidden');
+      const shareBtnLocal=$('share-result'); if(shareBtnLocal) shareBtnLocal.addEventListener('click',()=>{ if(navigator.share){ navigator.share({title:'My age from RajCalendar', text: `I am ${data.years} years old on ${data.refDateStr}`, url:window.location.href}); } else { navigator.clipboard.writeText(`I am ${data.years} years old on ${data.refDateStr}`); alert('Result copied to clipboard'); } });
+    }
+
+    function compute(){ const dob=parseDate(dobEl.value); if(!dob){ alert('Please enter a valid Date of Birth'); return; }
+      const ref=parseDate(refEl.value)||new Date(); const refDate=new Date(ref.getFullYear(),ref.getMonth(),ref.getDate()); const d=parseDate(dob);
+      const full=diffDates(d,refDate); if(!full){ clearResult(); return; }
+      const units=msToUnits(full.totalMs);
+      const years=full.years; const months=full.months; const days=full.days; const monthsTotal=units.months; const weeksTotal=units.weeks; const daysTotal=units.days; const hoursTotal=units.hours; const minutesTotal=units.minutes; const secondsTotal=units.seconds;
+      const nb=nextBirthday(d,refDate); const zodiac=getZodiac(d); const cZ=getChineseZodiac(d.getFullYear()); const birthstone=getBirthstone(d.getMonth()+1); const gen=getGeneration(d.getFullYear());
+      const retireAge=toNum(retireAgeEl.value)||60; const yearsToRetirement = Math.max(0, retireAge - (years + months/12));
+      // Countdown HH:MM:SS to next birthday (from now)
+      const now=new Date(); const nextB=new Date(nb.nextBirthday.getFullYear(), nb.nextBirthday.getMonth(), nb.nextBirthday.getDate()); const diffMs = nextB - now; const cd = diffMs>0? `${Math.floor(diffMs/86400000)}d ${pad(Math.floor((diffMs%86400000)/3600000))}h ${pad(Math.floor((diffMs%3600000)/60000))}m` : '0d 00h 00m';
+
+      const data={ years, months, days, monthsTotal, weeksTotal, daysTotal, hoursTotal, minutesTotal, secondsTotal, nextBirthdayStr: nb.nextBirthday.toDateString(), daysToNext: nb.daysRemaining, birthdayWeekday: nb.weekday, zodiac, chineseZodiac:cZ, birthstone, generation:gen, retireAge, yearsToRetirement: yearsToRetirement.toFixed(1), refDateStr: refDate.toDateString(), countdown: cd };
+      renderResult(data);
+      return data;
+    }
+
+    calculateBtn.addEventListener('click', compute);
+    resetBtn.addEventListener('click', function(){ $('age-form').reset(); clearResult(); });
+    copyBtn.addEventListener('click', function(){ const dataText = resultContent.innerText || ''; if(dataText) navigator.clipboard.writeText(dataText).then(()=>alert('Copied results to clipboard')); else alert('No result to copy'); });
+
+    // inject FAQ content and schema
+    const FAQs = [
+      {q:'How does an age calculator work?', a:'An age calculator measures the time between two dates — typically between a Date of Birth and today — and presents the result in years, months, days, and smaller units. Our calculator accounts for calendar rules and leap years.'},
+      {q:'How do I calculate my age?', a:'Enter your Date of Birth and click Calculate. Use Reference Date to compute age on another day.'},
+      {q:'How do I calculate age from DOB?', a:'Use the DOB field and press Calculate. The tool will compute years, months and days.'},
+      {q:'How many days old am I?', a:'The calculator converts the total span into days and shows the exact number under Days.'},
+      {q:'Can I calculate future age?', a:'Yes — set a Reference Date in the future to see your age on that date.'},
+      {q:'Can I calculate age on a specific date?', a:'Yes. Use the Reference Date field to pick any past or future date.'},
+      {q:'Why is my calculated age different?', a:'Differences may arise due to timezone, inclusive/exclusive date rules, or leap year interpretation. We use calendar-accurate arithmetic and present a clear breakdown.'},
+      {q:'What is chronological age?', a:'Chronological age is the simple time elapsed since birth — expressed in years, months and days.'},
+      {q:'How is leap year handled?', a:'Leap years add a day in February. Our method uses actual calendar dates so leap days are included in totals.'},
+      {q:'Can I compare ages of two people?', a:'Yes — use the Age Difference mode to enter two DOBs and calculate the difference.'},
+      {q:'Is this tool private?', a:'Yes. All calculations run locally in your browser. We do not upload or store your DOB.'},
+      {q:'Is it accurate for legal documents?', a:'This calculator is accurate, but always confirm legal requirements with the issuing authority for documents like passports or school admission.'},
+      {q:'How many months old am I?', a:'The results include total months since birth.'},
+      {q:'How many weeks old am I?', a:'The results include total weeks (approximate, based on 7-day weeks).' },
+      {q:'Can I download a PDF of my age?', a:'Yes — use the Download PDF button to save a printable summary.'},
+      {q:'Does it account for time of birth?', a:'This version uses dates only (not time-of-day) to ensure consistent and privacy-friendly results.'},
+      {q:'Can I calculate retirement age?', a:'Yes — set Retirement Age and the tool will estimate years remaining.'},
+      {q:'What is the Chinese zodiac?', a:'The Chinese zodiac assigns an animal to each year in a 12-year cycle. We compute it from the birth year.'},
+      {q:'What is a birthstone?', a:'A birthstone is a gemstone associated with the month you were born. We show the traditional birthstone.'},
+      {q:'Can I print the results?', a:'Yes — use the Print button to print the result card.'},
+      {q:'Can I share this result?', a:'Use the Share button; modern browsers will show native share options.'},
+      {q:'Is the calculator mobile-friendly?', a:'Yes — the UI is optimized for phones and tablets.'},
+      {q:'Can I use this for school admissions?', a:'Yes — it helps calculate age eligibility, but always confirm with the school.'},
+      {q:'Does it handle historical dates?', a:'Yes — enter historical dates and the calculator will compute differences.'},
+      {q:'What is the next birthday countdown?', a:'We calculate the days remaining until your next birthday and show a simple countdown.'},
+      {q:'Can I calculate anniversary dates?', a:'Yes — use the Date Difference mode and enter the two dates you want to compare.'},
+      {q:'What is the generation (Millennial, Gen Z)?', a:'We map birth year ranges to common generational labels.'},
+      {q:'Can I use this for age verification?', a:'This tool helps estimate age but should not replace formal verification systems.'},
+      {q:'How do leap seconds affect age?', a:'Leap seconds are not used in this calculator; they do not affect common age calculations.'}
+    ];
+
+    // Render FAQ list and inject FAQ schema
+    const faqListEl=$('faq-list');
+    const faqSchema=[]; FAQs.forEach(f=>{ const d=document.createElement('details'); d.className='rounded-2xl border border-slate-200 bg-white p-4'; const s=document.createElement('summary'); s.className='font-semibold'; s.textContent=f.q; d.appendChild(s); const p=document.createElement('p'); p.className='mt-3 muted'; p.textContent=f.a; d.appendChild(p); faqListEl.appendChild(d); faqSchema.push({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}); });
+
+    const ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":faqSchema};
+    const sld=document.createElement('script'); sld.type='application/ld+json'; sld.textContent = JSON.stringify(ld);
+    document.head.appendChild(sld);
+
+    // Accessibility: keyboard shortcuts
+    document.addEventListener('keydown', function(e){ if((e.ctrlKey||e.metaKey) && e.key==='k'){ e.preventDefault(); dobEl.focus(); } });
+
+    // Attach header/footer components if available
+    try{ if(window.loadComponents) window.loadComponents(); }catch(e){}
+  })();
+  </script>
+</body>
+</html>

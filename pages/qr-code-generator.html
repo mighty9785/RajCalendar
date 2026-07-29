@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free QR Code Generator Online | Rajasthan Calendar</title>
+  <meta name="description" content="Generate free, secure QR codes for website URLs in your browser. Create QR codes instantly, no registration, and download PNG files safely online today.">
+  <meta name="keywords" content="free qr code generator, qr code generator online, qr code maker, qr code creator, url qr code generator, website qr code generator, create qr code online, generate qr code, qr generator, online qr maker">
+  <meta name="author" content="Rajasthan Calendar">
+  <meta name="theme-color" content="#f8f3ea">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="language" content="en">
+  <link rel="canonical" href="https://rajcalendar.in/pages/qr-code-generator.html">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a8a'/%3E%3Crect x='14' y='14' width='36' height='36' rx='8' fill='white'/%3E%3Cpath d='M24 24h8v8h-8zM32 24h8v8h-8zM24 32h8v8h-8zM32 32h8v8h-8z' fill='%23be123c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <meta property="og:site_name" content="Rajasthan Calendar">
+  <meta property="og:title" content="Free QR Code Generator Online | Rajasthan Calendar">
+  <meta property="og:description" content="Generate free, secure QR codes for website URLs in your browser. Create QR codes instantly, no registration, and download PNG files safely online today.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rajcalendar.in/pages/qr-code-generator.html">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Free QR Code Generator Online | Rajasthan Calendar">
+  <meta property="twitter:description" content="Generate free, secure QR codes for website URLs in your browser. Create QR codes instantly, no registration, and download PNG files safely online today.">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      padding: 0.75rem 1rem;
+      background: #1e3a8a;
+      color: white;
+      border-radius: 0 0 0.75rem 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .trust-badges {
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 1rem;
+      padding: 0.9rem 1rem;
+      background: #fff;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+    }
+
+    .trust-badge strong {
+      display: block;
+      color: #1f2937;
+      font-size: 0.95rem;
+    }
+
+    .trust-badge span {
+      color: #64748b;
+      font-size: 0.83rem;
+    }
+
+    .content-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 1.5rem;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 16px 45px rgba(15, 23, 42, 0.06);
+    }
+
+    .download-disabled {
+      cursor: not-allowed;
+      opacity: 0.7;
+    }
+
+    .download-enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body class="site-shell bg-raj-sand text-gray-800">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="header-container"></div>
+
+  <main id="main-content" class="flex-1 py-12 md:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <nav aria-label="Breadcrumb" class="mb-6 text-sm">
+        <ol class="flex flex-wrap items-center gap-2 text-gray-600">
+          <li><a href="../index.html" class="font-semibold text-raj-royal hover:text-raj-pink">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><span aria-current="page">QR Code Generator</span></li>
+        </ol>
+      </nav>
+
+      <section class="section-card rounded-3xl p-6 md:p-10 lg:p-12">
+        <div class="max-w-3xl mx-auto">
+          <div class="mb-8 text-center">
+            <span class="inline-flex items-center justify-center rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-raj-pink">Free Utility Tool</span>
+            <h1 class="mt-4 text-3xl md:text-4xl font-bold text-gray-900">Free QR Code Generator Online</h1>
+            <p class="mt-3 text-sm md:text-base text-gray-600">Create a QR code for any valid website URL in a few clicks, right from your browser, with instant preview and PNG download.</p>
+          </div>
+
+          <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] items-start">
+            <div class="qr-form-panel rounded-2xl border border-slate-200 bg-white/85 p-5 md:p-7 shadow-sm">
+              <form id="qr-form" novalidate aria-labelledby="generator-title">
+                <label for="qr-url" class="mb-2 block text-sm font-semibold text-gray-800">Website URL</label>
+                <div class="relative">
+                  <input
+                    id="qr-url"
+                    name="qr-url"
+                    type="text"
+                    inputmode="url"
+                    autocomplete="url"
+                    placeholder="https://example.com"
+                    class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-gray-800 shadow-sm transition focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-royal-100"
+                    aria-describedby="qr-status"
+                    aria-required="true"
+                  >
+                </div>
+
+                <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                  <button type="submit" id="generate-btn" class="inline-flex items-center justify-center rounded-xl bg-raj-royal px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-blue-900 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                    Generate QR Code
+                  </button>
+                  <button type="button" id="clear-btn" class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-gray-700 transition hover:border-raj-pink hover:text-raj-pink focus:outline-none focus:ring-2 focus:ring-rose-200">
+                    Clear
+                  </button>
+                </div>
+
+                <p id="qr-status" class="mt-4 min-h-[1.5rem] text-sm font-medium" aria-live="polite"></p>
+              </form>
+            </div>
+
+            <div class="qr-preview-panel rounded-2xl border border-slate-200 bg-white/85 p-5 md:p-7 shadow-sm">
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <h2 id="generator-title" class="text-lg font-bold text-gray-900">Preview</h2>
+                <button type="button" id="download-btn" class="download-disabled inline-flex items-center justify-center rounded-xl bg-raj-pink px-4 py-2 text-sm font-semibold text-white transition hover:bg-rose-700 focus:outline-none focus:ring-2 focus:ring-rose-200" disabled>
+                  Download PNG
+                </button>
+              </div>
+
+              <div id="qr-preview" class="qr-preview-frame flex items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-6 text-center transition">
+                <div class="qr-placeholder">
+                  <div class="qr-placeholder-icon" aria-hidden="true">
+                    <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="12" y="12" width="56" height="56" rx="12" stroke="#1e3a8a" stroke-width="3" opacity="0.8"/>
+                      <rect x="23" y="23" width="34" height="34" rx="8" stroke="#be123c" stroke-width="3" opacity="0.8"/>
+                      <path d="M31 31H40V40H31V31ZM40 31H49V40H40V31ZM31 40H40V49H31V40ZM40 40H49V49H40V40Z" fill="#1e3a8a"/>
+                      <path d="M52 32H57V37H52V32ZM52 43H57V48H52V43Z" fill="#be123c"/>
+                    </svg>
+                  </div>
+                  <p class="mt-4 text-sm font-semibold text-gray-700">Your QR code preview will appear here.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-8 content-card p-6 md:p-8 lg:p-10">
+        <div class="trust-badges mb-8">
+          <div class="trust-badge"><div aria-hidden="true">🔒</div><div><strong>Secure Processing</strong><span>Browser-based and private</span></div></div>
+          <div class="trust-badge"><div aria-hidden="true">🛡</div><div><strong>Privacy First</strong><span>No personal data stored</span></div></div>
+          <div class="trust-badge"><div aria-hidden="true">⚡</div><div><strong>Instant Generation</strong><span>Fast results in seconds</span></div></div>
+          <div class="trust-badge"><div aria-hidden="true">📱</div><div><strong>Mobile Friendly</strong><span>Works perfectly on phones</span></div></div>
+          <div class="trust-badge"><div aria-hidden="true">💯</div><div><strong>Free Forever</strong><span>No registration required</span></div></div>
+          <div class="trust-badge"><div aria-hidden="true">🌐</div><div><strong>Browser Based</strong><span>No software download needed</span></div></div>
+        </div>
+
+        <div class="grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
+          <div>
+            <h2 class="text-2xl font-bold text-gray-900">About this QR code generator</h2>
+            <p class="mt-4 text-base leading-8 text-gray-700">Our free QR code generator helps individuals, businesses, educational institutions, and government departments turn a website URL into a clean, scannable QR code in seconds. The tool is designed for speed, simplicity, and trust. It works entirely in your browser, which means your input stays on your device and is never sent to a server for processing. That makes it a strong choice for users who want a secure QR generator that is quick, reliable, and easy to use on both desktop and mobile devices.</p>
+            <p class="mt-4 text-base leading-8 text-gray-700">Whether you need a QR code for a government portal, an official website, a business landing page, a promotional campaign, or a classroom resource, this QR generator provides a practical solution without requiring login or registration. It is ideal for users who want to create QR codes online without installing extra software or signing up for an account.</p>
+          </div>
+          <div class="rounded-2xl bg-slate-50 p-5 md:p-6 border border-slate-200">
+            <h3 class="text-xl font-semibold text-gray-900">Why choose this tool</h3>
+            <ul class="mt-4 space-y-3 text-sm leading-7 text-gray-700">
+              <li>• No registration, no account creation, and no hidden steps.</li>
+              <li>• Quick QR generation with instant preview and download.</li>
+              <li>• Great for official, educational, and business use.</li>
+              <li>• Built for accessibility and responsive mobile use.</li>
+              <li>• Works entirely in your browser with no data stored.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-8 grid gap-8 lg:grid-cols-2">
+        <article class="content-card p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-gray-900">Features that make this QR generator useful</h2>
+          <p class="mt-4 text-base leading-8 text-gray-700">This browser-based QR generator delivers a fast and dependable experience for anyone who wants to create a QR code for a URL. The interface is simple enough for first-time users, yet robust enough for professionals who need a dependable online QR maker for daily tasks. Each generated code is ready to preview instantly, and the PNG download option makes sharing and printing easy.</p>
+          <p class="mt-4 text-base leading-8 text-gray-700">Users can create a QR code for website URLs, product pages, official announcements, registration links, school resources, and service pages. The tool is useful for campaigns, public notices, digital invitations, event pages, payment links, and other common use cases where a QR code needs to be shared quickly and clearly.</p>
+        </article>
+        <article class="content-card p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-gray-900">Privacy, security, and browser processing</h2>
+          <p class="mt-4 text-base leading-8 text-gray-700">Security and trust are central to this experience. The QR generator processes data locally in the browser, so there is no need to upload your URL to a third-party server. In practical terms, that means your information remains private, your generated code is created without unnecessary data tracking, and the tool remains suitable for users who value privacy and confidentiality.</p>
+          <p class="mt-4 text-base leading-8 text-gray-700">This makes it especially helpful for public sector communication, internal notices, documents, and educational content where sensitive or official links may be involved. It also supports the expectation that a secure QR generator should be clear about how it works and what it does not collect.</p>
+        </article>
+      </section>
+
+      <section class="mt-8 content-card p-6 md:p-8 lg:p-10">
+        <h2 class="text-2xl font-bold text-gray-900">Who can use this QR code maker</h2>
+        <div class="mt-6 grid gap-6 md:grid-cols-3">
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900">Business use</h3>
+            <p class="mt-2 text-sm leading-7 text-gray-700">Perfect for linking customers to websites, menus, services, contact pages, promotions, and digital brochures.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900">Educational use</h3>
+            <p class="mt-2 text-sm leading-7 text-gray-700">Useful for lesson materials, study resources, school websites, event invitations, and academic announcements.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900">Government and official use</h3>
+            <p class="mt-2 text-sm leading-7 text-gray-700">A practical solution for official portals, public notices, departmental links, citizen services, and trusted web communication.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-8 grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">
+        <article class="content-card p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-gray-900">Fast, mobile-friendly, and effortless to use</h2>
+          <p class="mt-4 text-base leading-8 text-gray-700">This page is built to be responsive and accessible, so it works smoothly on phones, tablets, and desktops. The layout remains clear for mobile users who want to generate a QR code on the go, while the larger screen experience keeps the preview and controls easy to review. The tool supports keyboard navigation, strong focus states, and clear status updates so users always know what is happening.</p>
+          <p class="mt-4 text-base leading-8 text-gray-700">Because it is a browser-based QR generator, there is no installation, no complicated setup, and no registration hurdle. It is designed for instant use, which is why it is perfect for quick public sharing, communications, digital notices, and simple website linking tasks.</p>
+        </article>
+        <article class="content-card p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-gray-900">Related tools</h2>
+          <ul class="mt-4 space-y-3 text-sm leading-7 text-gray-700">
+            <li>• <a href="../index.html" class="font-semibold text-raj-royal hover:text-raj-pink">Rajasthan Calendar</a></li>
+            <li>• <a href="holidays-guide.html" class="font-semibold text-raj-royal hover:text-raj-pink">Holiday and festival guide</a></li>
+            <li>• <a href="about-us.html" class="font-semibold text-raj-royal hover:text-raj-pink">About this website</a></li>
+            <li>• <a href="contact.html" class="font-semibold text-raj-royal hover:text-raj-pink">Contact us</a></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="mt-8 content-card p-6 md:p-8 lg:p-10">
+        <h2 class="text-2xl font-bold text-gray-900">Frequently asked questions</h2>
+        <div class="mt-6 space-y-4">
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Is this QR generator free?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. This free QR code generator is available for unlimited use without any registration or subscription fee.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Do you store my URL or generated QR data?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">No. This tool processes content directly in your browser and does not store your input or generated QR data on a server.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Can I generate a QR code for a website URL?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. Enter a valid HTTPS or HTTP URL and the tool will generate a QR code instantly.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Can I download the QR code as a PNG?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. Once the QR code is generated, you can download it as a PNG image for sharing, printing, or embedding.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Is it secure for government or official use?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. The tool is suitable for departments, institutions, and official websites because it keeps your work local and private.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Does it work on mobile devices?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. The interface is responsive and designed to work smoothly on phones and tablets.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Can I create unlimited QR codes?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. You can generate as many QR codes as you need without any account restrictions.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Is there any registration required?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">No. You can use the tool immediately without creating an account or sharing personal details.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Can I use it for educational purposes?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. Teachers, students, schools, and training centers can use it for resources and communication.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Does the tool work without an internet connection?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">The page needs an initial connection to load the script, but once it is loaded, the QR generation works locally in the browser.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Is the QR creation instant?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. The generated preview appears almost immediately after you submit a valid URL.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Can I use it for business promotions?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Absolutely. It is well suited for promotional pages, service links, product pages, and contact information.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Is this a good QR creator for official websites?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. Its secure, browser-based workflow makes it a practical choice for official and public-facing links.</p>
+          </details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-semibold text-gray-900">Is it suitable for a QR code generator for India?</summary>
+            <p class="mt-3 text-sm leading-7 text-gray-700">Yes. It works for users across India and elsewhere and supports standard URL-based QR creation for local and national websites.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Rajasthan Calendar",
+        "url": "https://rajcalendar.in/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://rajcalendar.in/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Rajasthan Calendar",
+        "url": "https://rajcalendar.in/",
+        "sameAs": [
+          "https://rajcalendar.in/"
+        ],
+        "description": "A trusted source for calendars, holidays, and practical digital utilities in Rajasthan."
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Free QR Code Generator Online",
+        "url": "https://rajcalendar.in/pages/qr-code-generator.html",
+        "description": "Generate free, secure QR codes for website URLs directly in your browser with instant preview and PNG download.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "browserRequirements": "Requires a modern web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "featureList": [
+          "Instant QR code generation",
+          "Secure browser-based processing",
+          "No registration required",
+          "PNG download",
+          "Mobile friendly interface"
+        ],
+        "isAccessibleForFree": true
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "QR Code Generator",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "url": "https://rajcalendar.in/pages/qr-code-generator.html",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://rajcalendar.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "QR Code Generator",
+            "item": "https://rajcalendar.in/pages/qr-code-generator.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this QR generator free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. This free QR code generator is available for unlimited use without registration or subscription fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you store my URL or generated QR data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tool processes content directly in your browser and does not store your input or generated QR data on a server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download the QR code as a PNG?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Once the QR code is generated, you can download it as a PNG image for sharing, printing, or embedding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on mobile devices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The interface is responsive and designed to work smoothly on phones and tablets."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="../js/qr-code-generator.js"></script>
+  <script src="../js/components.js"></script>
+</body>
+</html>

@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMI Calculator India | Home, Personal, Car, Education Loan</title>
+  <meta name="description" content="Calculate EMI for home, personal, car, bike, education, business, gold, and other loans in India with a free, fast, and secure online calculator.">
+  <meta name="keywords" content="emi loan calculator, loan calculator, emi calculator loan, loan emi calculator, home emi calculator, emi car calculator, emi calculator car, car emi calculator, home loan calculator, emi home loan calculator, home loan calculator emi, home loan emi calculator, emi calculator home, emi calculator car loan, car loan calculator, car loan calculator emi, personal emi calculator, personal loan calculator, car loan emi calculator, personal loan emi calculator, personal loan, personal loan emi calculator, emi calculator personal loan, emi interest calculator, interest calculator, bank emi calculator, emi calculator for loan, hdfc emi calculator, emi calculator hdfc, interest rate calculator, emi calculator sbi, bank loan emi calculator, sbi emi calculator, hdfc loan emi calculator, emi calculator for home, bike emi calculator, emi calculator bike, emi calculator for home loan, emi calculator for car, emi calculator online, online emi calculator, icici emi calculator, hdfc emi calculator home loan, hdfc home loan emi calculator, home loan interest rate, car loan interest rate">
+  <meta name="author" content="Rajasthan Calendar">
+  <meta name="theme-color" content="#f8f3ea">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="language" content="en">
+  <link rel="canonical" href="https://rajcalendar.in/pages/emi-calculator.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta property="og:site_name" content="Rajasthan Calendar">
+  <meta property="og:title" content="EMI Calculator India | Home, Personal, Car, Education Loan">
+  <meta property="og:description" content="Calculate EMI for home, personal, car, bike, education, business, gold, and other loans in India with a free, fast, and secure online calculator.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rajcalendar.in/pages/emi-calculator.html">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="EMI Calculator India | Home, Personal, Car, Education Loan">
+  <meta property="twitter:description" content="Calculate EMI for home, personal, car, bike, education, business, gold, and other loans in India with a free, fast, and secure online calculator.">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --page-bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f8fbff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --primary: #1e3a8a;
+      --primary-soft: #eef4ff;
+      --accent: #ea580c;
+      --success: #15803d;
+      --border: #e2e8f0;
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+    body {
+      font-family: 'Noto Sans', sans-serif;
+      background: var(--page-bg);
+      color: var(--text);
+    }
+    ::selection {
+      background: #bfdbfe;
+      color: #0f172a;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      padding: 0.75rem 1rem;
+      background: var(--primary);
+      color: white;
+      border-radius: 0 0 0.75rem 0;
+    }
+    .skip-link:focus {
+      left: 0;
+    }
+    .section-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .glass-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(16px);
+    }
+    .slider {
+      accent-color: var(--primary);
+    }
+    .result-pill {
+      border: 1px solid #dbeafe;
+      background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+      border-radius: 1rem;
+      color: var(--text);
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 0.8rem 0.95rem;
+      background: #fff;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.05);
+    }
+    .formula-box {
+      border-left: 4px solid var(--primary);
+      background: linear-gradient(135deg, #f8fbff 0%, #fff7ed 100%);
+      color: var(--text-muted);
+    }
+    input, select, textarea {
+      background: #ffffff !important;
+      color: var(--text) !important;
+      border-color: #d8e2ee !important;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--primary) !important;
+      box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.12) !important;
+      outline: none;
+    }
+    button {
+      transition: all 0.2s ease;
+    }
+    button:hover {
+      transform: translateY(-1px);
+    }
+    table thead th {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    table tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+    table tbody tr:hover {
+      background: #eef4ff;
+    }
+    .text-emi-900 { color: #0f172a; }
+    .text-emi-800 { color: #1f2937; }
+    .text-emi-700 { color: #334155; }
+    .text-emi-600 { color: #475569; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page-bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-soft: #f8fbff;
+        --text: #0f172a;
+        --text-muted: #475569;
+        --border: #e2e8f0;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "EMI Calculator India | Home, Personal, Car, Education Loan",
+    "description": "Calculate EMI for home, personal, car, bike, education, business, gold, and other loans in India with a free, fast, and secure online calculator.",
+    "keywords": "emi loan calculator, loan calculator, emi calculator loan, loan emi calculator, home emi calculator, emi car calculator, emi calculator car, car emi calculator, home loan calculator, emi home loan calculator, home loan calculator emi, home loan emi calculator, emi calculator home, emi calculator car loan, car loan calculator, car loan calculator emi, personal emi calculator, personal loan calculator, car loan emi calculator, personal loan emi calculator, personal loan, personal loan emi calculator, emi calculator personal loan, emi interest calculator, interest calculator, bank emi calculator, emi calculator for loan, hdfc emi calculator, emi calculator hdfc, interest rate calculator, emi calculator sbi, bank loan emi calculator, sbi emi calculator, hdfc loan emi calculator, emi calculator for home, bike emi calculator, emi calculator bike, emi calculator for home loan, emi calculator for car, emi calculator online, online emi calculator, icici emi calculator, hdfc emi calculator home loan, hdfc home loan emi calculator, home loan interest rate, car loan interest rate",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rajasthan Calendar",
+      "url": "https://rajcalendar.in"
+    }
+  }
+  </script>
+</head>
+<body class="site-shell bg-raj-sand text-emi-800">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="header-container"></div>
+
+  <main id="main-content" class="flex-1 py-10 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-6 text-sm">
+        <ol class="flex flex-wrap items-center gap-2 text-emi-600">
+          <li><a href="../index.html" class="font-semibold text-raj-royal hover:text-raj-pink">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><span aria-current="page">EMI Calculator</span></li>
+        </ol>
+      </nav>
+
+      <section class="section-card rounded-[2rem] p-6 md:p-10 lg:p-12">
+        <div class="max-w-4xl mx-auto text-center">
+          <span class="inline-flex items-center rounded-full bg-amber-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.3em] text-raj-pink">Free Financial Tool</span>
+          <h1 class="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-emi-900">EMI Calculator India</h1>
+          <p class="mt-4 text-sm md:text-base leading-8 text-emi-600">Calculate monthly EMI for home, personal, car, education, business, gold, and other loans in India with a premium, mobile-first calculator built for speed, clarity, and trust.</p>
+        </div>
+
+        <div class="mt-8 grid gap-8 xl:grid-cols-[1.05fr_0.95fr] items-start">
+          <div class="space-y-6">
+            <div class="glass-card rounded-[1.5rem] p-5 md:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 class="text-xl font-semibold text-emi-900">Loan details</h2>
+                  <p class="text-sm text-emi-600">Adjust the values to see EMI instantly.</p>
+                </div>
+                <div class="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700">
+                  <i class="fa-solid fa-bolt"></i>
+                  Live calculation
+                </div>
+              </div>
+
+              <form id="emi-form" class="mt-6 space-y-5" novalidate>
+                <div class="grid gap-5 md:grid-cols-2">
+                  <div>
+                    <label for="loan-type" class="mb-2 block text-sm font-semibold text-emi-800">Loan type</label>
+                    <select id="loan-type" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100">
+                      <option>Home Loan</option>
+                      <option>Personal Loan</option>
+                      <option>Car Loan</option>
+                      <option>Bike Loan</option>
+                      <option>Education Loan</option>
+                      <option>Gold Loan</option>
+                      <option>Business Loan</option>
+                      <option>Mortgage Loan</option>
+                      <option>Loan Against Property</option>
+                      <option>Agriculture Loan</option>
+                      <option>Commercial Vehicle Loan</option>
+                      <option>Consumer Durable Loan</option>
+                      <option>Credit Card EMI</option>
+                      <option>Medical Loan</option>
+                      <option>Wedding Loan</option>
+                      <option>Travel Loan</option>
+                      <option>Two Wheeler Loan</option>
+                      <option>Construction Loan</option>
+                      <option>Plot Loan</option>
+                      <option>Custom Loan</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="bank-name" class="mb-2 block text-sm font-semibold text-emi-800">Bank or lender</label>
+                    <select id="bank-name" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100">
+                      <option value="State Bank of India (SBI)" selected>State Bank of India (SBI)</option>
+                      <option value="HDFC Bank">HDFC Bank</option>
+                      <option value="ICICI Bank">ICICI Bank</option>
+                      <option value="Axis Bank">Axis Bank</option>
+                      <option value="Kotak Mahindra Bank">Kotak Mahindra Bank</option>
+                      <option value="Punjab National Bank (PNB)">Punjab National Bank (PNB)</option>
+                      <option value="Bank of Baroda">Bank of Baroda</option>
+                      <option value="Canara Bank">Canara Bank</option>
+                      <option value="Union Bank of India">Union Bank of India</option>
+                      <option value="Bank of India">Bank of India</option>
+                      <option value="IDBI Bank">IDBI Bank</option>
+                      <option value="Indian Bank">Indian Bank</option>
+                      <option value="IndusInd Bank">IndusInd Bank</option>
+                      <option value="Yes Bank">Yes Bank</option>
+                      <option value="IDFC First Bank">IDFC First Bank</option>
+                     
+                      <option>UCO Bank</option>
+                      <option>Indian Overseas Bank</option>
+                      <option>Punjab &amp; Sind Bank</option>
+                      <option>Federal Bank</option>
+                      <option>Kotak Mahindra Bank</option>
+                      <option>IndusInd Bank</option>
+                      <option>Yes Bank</option>
+                      <option>RBL Bank</option>
+                      <option>Bandhan Bank</option>
+                      <option>South Indian Bank</option>
+                      <option>AU Small Finance Bank</option>
+                      <option>IDFC FIRST Bank</option>
+                      <option>Karnataka Bank</option>
+                      <option>Karur Vysya Bank</option>
+                      <option>Tamilnad Mercantile Bank</option>
+                      <option>CSB Bank</option>
+                      <option>DBS Bank India</option>
+                      <option>Standard Chartered</option>
+                      <option>HSBC India</option>
+                      <option>Citibank India</option>
+                      <option>LIC Housing Finance</option>
+                      <option>Bajaj Finance</option>
+                      <option>Tata Capital</option>
+                      <option>Aditya Birla Finance</option>
+                      <option>Mahindra Finance</option>
+                      <option>Shriram Finance</option>
+                      <option>L&amp;T Finance</option>
+                      <option>Muthoot Finance</option>
+                      <option>Manappuram Finance</option>
+                      <option>Other / Custom</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid gap-5 md:grid-cols-2">
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <label for="loan-amount" class="mb-2 block text-sm font-semibold text-emi-800">Loan amount</label>
+                      <span id="loan-amount-display" class="text-xs font-semibold text-raj-royal">₹10,00,000</span>
+                    </div>
+                    <input id="loan-amount" type="text" inputmode="numeric" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" value="1000000">
+                    <input id="loan-amount-slider" type="range" min="50000" max="100000000" step="50000" value="1000000" class="slider mt-3 w-full">
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <label for="interest-rate" class="mb-2 block text-sm font-semibold text-emi-800">Interest rate (%)</label>
+                      <span id="interest-rate-display" class="text-xs font-semibold text-raj-royal">8.5%</span>
+                    </div>
+                    <input id="interest-rate" type="text" inputmode="decimal" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" value="8.5">
+                    <input id="interest-rate-slider" type="range" min="4" max="24" step="0.1" value="8.5" class="slider mt-3 w-full">
+                  </div>
+                </div>
+
+                <div class="grid gap-5 md:grid-cols-[1.2fr_0.8fr]">
+                  <div>
+                    <label for="loan-tenure" class="mb-2 block text-sm font-semibold text-emi-800">Loan tenure (months)</label>
+                    <input id="loan-tenure" type="text" inputmode="numeric" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" value="240">
+                    <input id="loan-tenure-slider" type="range" min="0" max="360" step="1" value="240" class="slider mt-3 w-full">
+                  </div>
+                  <div>
+                    <label class="mb-2 block text-sm font-semibold text-emi-800">&nbsp;</label>
+                    <div class="text-sm text-emi-600">Values are in months</div>
+                  </div>
+                </div>
+
+                <div class="grid gap-5 md:grid-cols-2">
+                  <div>
+                    <label for="processing-fee" class="mb-2 block text-sm font-semibold text-emi-800">Processing fee (optional)</label>
+                    <input id="processing-fee" type="text" inputmode="numeric" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" value="0">
+                  </div>
+                  <div>
+                    <label for="down-payment" class="mb-2 block text-sm font-semibold text-emi-800">Down payment (optional)</label>
+                    <input id="down-payment" type="text" inputmode="numeric" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" value="0">
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                  <button type="submit" class="inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-raj-royal to-blue-700 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-blue-200">
+                    <i class="fa-solid fa-calculator mr-2"></i>Calculate EMI
+                  </button>
+                  <button type="button" id="reset-btn" class="inline-flex items-center justify-center rounded-2xl border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-emi-700 transition hover:border-raj-royal hover:text-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100">
+                    <i class="fa-solid fa-rotate-left mr-2"></i>Reset
+                  </button>
+                  <button type="button" id="download-schedule-btn" class="inline-flex items-center justify-center rounded-2xl border border-green-200 bg-white px-5 py-3 text-sm font-semibold text-emi-700 transition hover:border-green-600 hover:text-green-700 focus:outline-none focus:ring-2 focus:ring-green-100">
+                    <i class="fa-solid fa-download mr-2"></i>Download Schedule
+                  </button>
+                  <button type="button" id="print-btn" class="inline-flex items-center justify-center rounded-2xl border border-orange-200 bg-white px-5 py-3 text-sm font-semibold text-emi-700 transition hover:border-orange-600 hover:text-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-100">
+                    <i class="fa-solid fa-print mr-2"></i>Print
+                  </button>
+                  <button type="button" id="share-btn" class="inline-flex items-center justify-center rounded-2xl border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-emi-700 transition hover:border-raj-royal hover:text-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100">
+                    <i class="fa-solid fa-share-nodes mr-2"></i>Share
+                  </button>
+                  <button type="button" id="copy-link-btn" class="inline-flex items-center justify-center rounded-2xl border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-emi-700 transition hover:border-raj-royal hover:text-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100">
+                    <i class="fa-solid fa-link mr-2"></i>Copy Link
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <div class="glass-card rounded-[1.5rem] p-5 md:p-7">
+              <div class="flex items-center justify-between gap-3">
+                <h2 class="text-xl font-semibold text-emi-900">Formula</h2>
+                <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-raj-royal">Standard EMI</span>
+              </div>
+              <div class="formula-box mt-4 rounded-2xl p-4 text-sm leading-8 text-emi-700">
+                <div class="text-center text-lg font-semibold text-emi-900">EMI = P × R × (1 + R)^N ÷ ((1 + R)^N − 1)</div>
+                <div class="mt-3 grid gap-3 md:grid-cols-3 text-sm">
+                  <div><strong>P</strong> = Principal loan amount</div>
+                  <div><strong>R</strong> = Monthly interest rate</div>
+                  <div><strong>N</strong> = Total number of installments</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="xl:sticky xl:top-24 space-y-6">
+            <div class="glass-card rounded-[1.5rem] p-5 md:p-7">
+              <div class="flex items-center justify-between gap-3">
+                <h2 class="text-xl font-semibold text-emi-900">Loan summary</h2>
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700">Trusted</span>
+              </div>
+              <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                <div class="result-pill p-4">
+                  <p class="text-sm text-emi-600">Monthly EMI</p>
+                  <p id="emi-output" class="mt-2 text-2xl font-bold text-emi-900">₹0</p>
+                </div>
+                <div class="result-pill p-4">
+                  <p class="text-sm text-emi-600">Total amount</p>
+                  <p id="total-amount-output" class="mt-2 text-2xl font-bold text-emi-900">₹0</p>
+                </div>
+                <div class="result-pill p-4">
+                  <p class="text-sm text-emi-600">Total interest</p>
+                  <p id="interest-output" class="mt-2 text-xl font-bold text-emi-900">₹0</p>
+                </div>
+                <div class="result-pill p-4">
+                  <p class="text-sm text-emi-600">Principal</p>
+                  <p id="principal-output" class="mt-2 text-xl font-bold text-emi-900">₹0</p>
+                </div>
+              </div>
+
+              <div class="mt-5 rounded-2xl border border-blue-100 bg-white p-4 text-sm text-emi-700 shadow-sm">
+                <div class="flex items-center justify-between"><span>Interest %</span><strong id="interest-percent-output" class="text-raj-royal">0%</strong></div>
+                <div class="mt-2 flex items-center justify-between"><span>Loan end date</span><strong id="end-date-output" class="text-raj-royal">—</strong></div>
+                <div class="mt-2 flex items-center justify-between"><span>Total installments</span><strong id="installments-output" class="text-raj-royal">0</strong></div>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-[1.5rem] p-5 md:p-7">
+              <div class="flex items-center justify-between gap-3">
+                <h2 class="text-xl font-semibold text-emi-900">Charts</h2>
+                <span class="text-sm font-medium text-emi-600">Visual breakdown</span>
+              </div>
+              <div class="mt-5">
+                <canvas id="pie-chart" height="220"></canvas>
+              </div>
+              <div class="mt-6">
+                <canvas id="line-chart" height="220"></canvas>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="mt-8 glass-card rounded-[1.5rem] p-6 md:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-bold text-emi-900">Compare EMI scenarios</h2>
+            <p class="mt-2 text-sm text-emi-600">Compare different loan amounts, interest rates, and tenures side by side.</p>
+          </div>
+          <div class="rounded-full bg-orange-50 px-3 py-1 text-sm font-semibold text-orange-700">SBI vs HDFC • Personal vs Home</div>
+        </div>
+        <div class="mt-6 grid gap-6 lg:grid-cols-2">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-lg font-semibold text-emi-900">Scenario A</h3>
+            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+              <input id="compare-a-amount" type="text" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm" value="1000000">
+              <input id="compare-a-rate" type="text" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm" value="8.5">
+              <input id="compare-a-tenure" type="text" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm" value="240">
+              <input id="compare-a-unit" type="hidden" value="months">
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-lg font-semibold text-emi-900">Scenario B</h3>
+            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+              <input id="compare-b-amount" type="text" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm" value="1500000">
+              <input id="compare-b-rate" type="text" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm" value="9.2">
+              <input id="compare-b-tenure" type="text" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm" value="180">
+              <input id="compare-b-unit" type="hidden" value="months">
+            </div>
+          </div>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <button type="button" id="compare-btn" class="rounded-2xl bg-orange-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-orange-700">Compare EMI</button>
+        </div>
+        <div id="compare-output" class="mt-5 rounded-2xl border border-blue-100 bg-white p-5 text-sm leading-8 text-emi-700 shadow-sm"></div>
+      </section>
+
+      <section class="mt-8 glass-card rounded-[1.5rem] p-6 md:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-emi-900">Amortization schedule</h2>
+            <p class="mt-2 text-sm text-emi-600">Review the monthly breakdown of principal, interest, and balance.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <input id="schedule-search" type="search" placeholder="Search month or balance" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" aria-label="Search amortization schedule">
+            <button type="button" id="csv-btn" class="rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-emi-700">Download CSV</button>
+            <button type="button" id="excel-btn" class="rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-emi-700">Download Excel</button>
+            <button type="button" id="print-schedule-btn" class="rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-emi-700">Print</button>
+          </div>
+        </div>
+        <div class="mt-5 overflow-x-auto">
+          <table class="min-w-full text-sm text-left text-emi-700">
+            <thead class="bg-slate-50 text-xs uppercase tracking-[0.2em] text-emi-600">
+              <tr>
+                <th class="px-3 py-3">Month</th>
+                <th class="px-3 py-3">Opening balance</th>
+                <th class="px-3 py-3">Principal</th>
+                <th class="px-3 py-3">Interest</th>
+                <th class="px-3 py-3">EMI</th>
+                <th class="px-3 py-3">Closing balance</th>
+              </tr>
+            </thead>
+            <tbody id="amortization-body" class="divide-y divide-slate-200"></tbody>
+          </table>
+        </div>
+        <div id="pagination-controls" class="mt-5 flex flex-wrap items-center justify-between gap-3"></div>
+      </section>
+
+      <section class="mt-8 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+        <article class="glass-card rounded-[1.5rem] p-6 md:p-8">
+          <div class="trust-badges grid gap-3 md:grid-cols-2">
+            <div class="trust-badge"><i class="fa-solid fa-shield-halved text-raj-royal"></i><div><strong>Secure</strong><span>Private and local</span></div></div>
+            <div class="trust-badge"><i class="fa-solid fa-mobile-screen text-raj-royal"></i><div><strong>Mobile friendly</strong><span>Works smoothly on phones</span></div></div>
+            <div class="trust-badge"><i class="fa-solid fa-bolt text-raj-royal"></i><div><strong>Instant calculation</strong><span>Live EMI updates</span></div></div>
+            <div class="trust-badge"><i class="fa-solid fa-lock text-raj-royal"></i><div><strong>No registration</strong><span>Free and private</span></div></div>
+          </div>
+
+          <div class="mt-6 space-y-5 text-sm leading-8 text-emi-700">
+            <h2 class="text-2xl font-bold text-emi-900">What is EMI?</h2>
+            <p>EMI, or Equated Monthly Installment, is the fixed monthly payment you make to repay a loan over a chosen tenure. Every EMI has two parts: principal repayment and interest payment. A well-planned EMI helps borrowers budget their monthly expenses while staying on top of repayment commitments.</p>
+            <h2 class="mt-6 text-2xl font-bold text-emi-900">How EMI is calculated</h2>
+            <p>EMIs are calculated using the loan amount, annual interest rate, and repayment tenure. The formula uses compound interest principles so that early months pay more interest and later months repay more principal. This helps you understand your real repayment burden before signing the loan agreement.</p>
+            <h2 class="mt-6 text-2xl font-bold text-emi-900">Benefits of using this calculator</h2>
+            <p>This calculator helps you plan your loan smartly by showing monthly EMI, total interest burden, total amount payable, and a full amortization schedule. It is useful for salaried professionals, self-employed borrowers, businesses, students, and families planning long-term financial commitments.</p>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-[1.5rem] p-6 md:p-8">
+          <h2 class="text-2xl font-bold text-emi-900">Key factors affecting EMI</h2>
+          <div class="mt-5 space-y-4 text-sm leading-8 text-emi-700">
+            <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><strong>Loan amount:</strong> Higher principal means larger EMI.</div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><strong>Interest rate:</strong> Even a 0.5% change can significantly affect total cost.</div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><strong>Tenure:</strong> Longer repayment lowers EMI but increases total interest.</div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><strong>Processing fee:</strong> Added cost can slightly raise the effective outflow.</div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><strong>Down payment:</strong> A larger upfront payment lowers the loan burden.</div>
+          </div>
+        </article>
+      </section>
+
+      <section class="mt-8 glass-card rounded-[1.5rem] p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-emi-900">Loan guides</h2>
+        <div class="mt-6 grid gap-6 lg:grid-cols-2">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-lg font-semibold text-emi-900">Home loan guide</h3>
+            <p class="mt-3 text-sm leading-8 text-emi-700">Home loans are long-term commitments. Compare EMIs carefully, look at fixed versus floating rates, and confirm your eligibility before buying a property or refinancing an existing loan.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-lg font-semibold text-emi-900">Personal loan guide</h3>
+            <p class="mt-3 text-sm leading-8 text-emi-700">Personal loans usually have higher rates than secured loans. They are useful for emergencies, weddings, travel, or medical needs, but should be planned with strict monthly affordability checks.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-lg font-semibold text-emi-900">Car and bike loan guide</h3>
+            <p class="mt-3 text-sm leading-8 text-emi-700">Vehicle loans are often structured with shorter tenures and higher monthly affordability. A small change in rate or tenure can materially affect the total cost of ownership.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-lg font-semibold text-emi-900">Education and business loan guide</h3>
+            <p class="mt-3 text-sm leading-8 text-emi-700">Educational and business loans are often used for growth, skill development, or expansion. Evaluate EMI stress, cash flow, and repayment flexibilities before choosing the right lender.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-8 glass-card rounded-[1.5rem] p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-emi-900">Frequently asked questions</h2>
+        <div class="mt-6 space-y-4 text-sm leading-8 text-emi-700">
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Is this EMI calculator free?</summary><p class="mt-3">Yes. This calculator is completely free to use for home, personal, car, education, and other loan types.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Does the calculator store my data?</summary><p class="mt-3">No. The calculator runs in your browser and does not store personal financial data on a server.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I calculate EMI for different bank loans?</summary><p class="mt-3">Yes. You can select from major Indian banks or choose a custom lender and compare approximate rates.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I compare two loan scenarios?</summary><p class="mt-3">Yes. The compare section lets you evaluate different amounts, interest rates, and tenures side by side.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I download the amortization schedule?</summary><p class="mt-3">Yes. You can download the schedule as CSV or Excel and print it for offline reference.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Does it support Indian formatting?</summary><p class="mt-3">Yes. Amounts are displayed using the Indian numbering system such as ₹1,00,000 and ₹10,00,000.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I use it for a credit card EMI?</summary><p class="mt-3">Yes. The calculator can help you estimate monthly repayments for credit card EMI conversions and other short-term borrowing options.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">What if I want a custom loan type?</summary><p class="mt-3">You can choose the Custom Loan option and enter your own assumptions to calculate EMI for non-standard borrowing needs.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Is this useful for government and official planning?</summary><p class="mt-3">Yes. It is a helpful educational tool for families, institutions, government departments, and financial readers who want clarity on loan repayment.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I calculate EMI without logging in?</summary><p class="mt-3">Yes. The page is entirely browser-based and requires no sign-up or account creation.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Is the calculator suitable for business loans?</summary><p class="mt-3">Yes. It works for business loans, working capital repayment estimates, and other commercial borrowing plans.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I estimate a loan for a wedding or travel plan?</summary><p class="mt-3">Yes. The calculator can be used for wedding loans, travel loans, and similar personal finance needs.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Does it follow RBI-informed lending basics?</summary><p class="mt-3">The calculator is based on standard EMI math and is designed as an educational planning aid rather than formal financial advice.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">What is the difference between EMI and interest?</summary><p class="mt-3">EMI includes both principal and interest. The interest portion is higher in the early months and reduces over time as the outstanding balance declines.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I reduce my EMI burden?</summary><p class="mt-3">Yes. You can lower EMI by increasing down payment, negotiating a lower rate, choosing a longer tenure, or comparing alternate lenders.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Does the calculator support floating rates?</summary><p class="mt-3">Yes. You can enter the expected annual interest rate to model a floating-rate scenario and adjust it as needed.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I use it for agriculture and property loans?</summary><p class="mt-3">Yes. The calculator supports agriculture and loan-against-property scenarios as well.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Can I save or share the result?</summary><p class="mt-3">Yes. The page includes copy-link and share options for easy distribution.</p></details>
+          <details class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><summary class="cursor-pointer font-semibold text-emi-900">Is it suitable for both new and experienced borrowers?</summary><p class="mt-3">Yes. The layout is beginner-friendly while still offering professional-grade calculation tools and schedules.</p></details>
+        </div>
+      </section>
+
+      <section class="mt-8 glass-card rounded-[1.5rem] p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-emi-900">Search queries people use</h2>
+        <p class="mt-2 text-sm text-emi-600">Common search phrases that lead users to this calculator (helpful for discoverability).</p>
+        <details class="mt-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <summary class="cursor-pointer font-semibold text-emi-900">Show common search phrases</summary>
+          <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-emi-600">
+            <ul class="list-disc pl-5">
+              <li>emi loan calculator</li>
+              <li>loan calculator</li>
+              <li>emi calculator loan</li>
+              <li>loan emi calculator</li>
+              <li>home emi calculator</li>
+              <li>emi car calculator</li>
+              <li>emi calculator car</li>
+              <li>car emi calculator</li>
+              <li>home loan calculator</li>
+              <li>emi home loan calculator</li>
+              <li>home loan calculator emi</li>
+              <li>home loan emi calculator</li>
+              <li>emi calculator home</li>
+              <li>emi calculator car loan</li>
+              <li>car loan calculator</li>
+              <li>car loan calculator emi</li>
+              <li>personal emi calculator</li>
+              <li>personal loan calculator</li>
+              <li>car loan emi calculator</li>
+              <li>personal loan emi calculator</li>
+              <li>personal loan</li>
+              <li>personal loan emi calculator</li>
+              <li>emi calculator personal loan</li>
+              <li>emi interest calculator</li>
+              <li>interest calculator</li>
+              <li>bank emi calculator</li>
+              <li>emi calculator for loan</li>
+              <li>hdfc emi calculator</li>
+              <li>emi calculator hdfc</li>
+              <li>interest rate calculator</li>
+              <li>emi calculator sbi</li>
+              <li>bank loan emi calculator</li>
+              <li>sbi emi calculator</li>
+              <li>hdfc loan emi calculator</li>
+              <li>emi calculator for home</li>
+              <li>bike emi calculator</li>
+              <li>emi calculator bike</li>
+              <li>emi calculator for home loan</li>
+              <li>emi calculator for car</li>
+            </ul>
+            <ul class="list-disc pl-5">
+              <li>emi calculator online</li>
+              <li>online emi calculator</li>
+              <li>icici emi calculator</li>
+              <li>hdfc emi calculator home loan</li>
+              <li>hdfc home loan emi calculator</li>
+              <li>home loan interest rate</li>
+              <li>car loan interest rate</li>
+              <li>emi calculator sbi bank</li>
+              <li>emi for car loan</li>
+              <li>calculate emi</li>
+              <li>monthly emi calculator</li>
+              <li>loan emi chart</li>
+              <li>emi calculator with amortization</li>
+              <li>compare emi</li>
+              <li>home loan emi calculator india</li>
+              <li>personal loan emi india</li>
+              <li>car emi calculator india</li>
+              <li>bike loan emi calculator</li>
+              <li>education loan emi calculator</li>
+              <li>gold loan emi calculator</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <section class="mt-8 glass-card rounded-[1.5rem] p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-emi-900">Related tools</h2>
+        <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <a href="#" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"><h3 class="font-semibold text-emi-900">Home Loan Eligibility Calculator</h3><p class="mt-2 text-sm text-emi-600">Plan affordability before applying for a property loan.</p></a>
+          <a href="#" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"><h3 class="font-semibold text-emi-900">SIP Calculator</h3><p class="mt-2 text-sm text-emi-600">Estimate long-term investment growth.</p></a>
+          <a href="#" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"><h3 class="font-semibold text-emi-900">FD Calculator</h3><p class="mt-2 text-sm text-emi-600">Compare fixed deposit maturity values.</p></a>
+          <a href="#" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"><h3 class="font-semibold text-emi-900">PPF Calculator</h3><p class="mt-2 text-sm text-emi-600">Estimate public provident fund growth.</p></a>
+          <a href="#" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"><h3 class="font-semibold text-emi-900">Income Tax Calculator</h3><p class="mt-2 text-sm text-emi-600">Plan tax obligations with simple estimates.</p></a>
+          <a href="#" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"><h3 class="font-semibold text-emi-900">GST Calculator</h3><p class="mt-2 text-sm text-emi-600">Calculate tax on goods and services.</p></a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Rajasthan Calendar",
+        "url": "https://rajcalendar.in/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Rajasthan Calendar",
+        "url": "https://rajcalendar.in/"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "EMI Calculator India",
+        "url": "https://rajcalendar.in/pages/emi-calculator.html",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "description": "Free online EMI calculator for home, personal, car, education, business and other loans in India.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "featureList": [
+          "Instant EMI calculation",
+          "Amortization schedule",
+          "Charts and comparisons",
+          "Mobile friendly"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rajcalendar.in/"},
+          {"@type": "ListItem", "position": 2, "name": "EMI Calculator", "item": "https://rajcalendar.in/pages/emi-calculator.html"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Is this EMI calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the calculator is free to use for a wide range of loan scenarios."}},
+          {"@type": "Question", "name": "Can I compare two EMI scenarios?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you can compare different loan amounts, interest rates, and tenures side by side."}},
+          {"@type": "Question", "name": "Can I download the amortization schedule?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the page supports CSV, Excel, and print actions for monthly schedules."}}
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script src="../js/components.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById('emi-form');
+      const loanType = document.getElementById('loan-type');
+      const bankName = document.getElementById('bank-name');
+      const loanAmountInput = document.getElementById('loan-amount');
+      const loanAmountSlider = document.getElementById('loan-amount-slider');
+      const interestRateInput = document.getElementById('interest-rate');
+      const interestRateSlider = document.getElementById('interest-rate-slider');
+      const tenureInput = document.getElementById('loan-tenure');
+      const tenureSlider = document.getElementById('loan-tenure-slider');
+      const processingFeeInput = document.getElementById('processing-fee');
+      const downPaymentInput = document.getElementById('down-payment');
+      const emiOutput = document.getElementById('emi-output');
+      const totalAmountOutput = document.getElementById('total-amount-output');
+      const interestOutput = document.getElementById('interest-output');
+      const principalOutput = document.getElementById('principal-output');
+      const interestPercentOutput = document.getElementById('interest-percent-output');
+      const endDateOutput = document.getElementById('end-date-output');
+      const installmentsOutput = document.getElementById('installments-output');
+      const loanAmountDisplay = document.getElementById('loan-amount-display');
+      const interestRateDisplay = document.getElementById('interest-rate-display');
+      const resetBtn = document.getElementById('reset-btn');
+      const downloadScheduleBtn = document.getElementById('download-schedule-btn');
+      const printBtn = document.getElementById('print-btn');
+      const shareBtn = document.getElementById('share-btn');
+      const copyLinkBtn = document.getElementById('copy-link-btn');
+      const scheduleSearch = document.getElementById('schedule-search');
+      const amortizationBody = document.getElementById('amortization-body');
+      const paginationControls = document.getElementById('pagination-controls');
+      const csvBtn = document.getElementById('csv-btn');
+      const excelBtn = document.getElementById('excel-btn');
+      const printScheduleBtn = document.getElementById('print-schedule-btn');
+      const compareBtn = document.getElementById('compare-btn');
+      const compareOutput = document.getElementById('compare-output');
+      const pieChartCanvas = document.getElementById('pie-chart');
+      const lineChartCanvas = document.getElementById('line-chart');
+      const bankPresets = {
+        'State Bank of India (SBI)': { home: 8.4, personal: 10.8, car: 8.9, bike: 9.4, education: 9.2, gold: 9.5, business: 11.8, mortgage: 9.5, 'loan against property': 10.2, agriculture: 9.4, 'commercial vehicle': 10.4, 'consumer durable': 13.2, 'credit card': 3.5, medical: 12.2, wedding: 12.8, travel: 11.2, 'two wheeler': 10.2, construction: 9.8, plot: 10.5, custom: 10.5 },
+        'HDFC Bank': { home: 8.2, personal: 10.5, car: 8.7, bike: 9.2, education: 9.0, gold: 9.2, business: 11.5, mortgage: 9.3, 'loan against property': 9.8, agriculture: 9.0, 'commercial vehicle': 10.0, 'consumer durable': 12.8, 'credit card': 3.2, medical: 11.8, wedding: 12.2, travel: 10.8, 'two wheeler': 9.8, construction: 9.4, plot: 10.0, custom: 10.0 },
+        'ICICI Bank': { home: 8.3, personal: 10.6, car: 8.8, bike: 9.3, education: 9.1, gold: 9.3, business: 11.6, mortgage: 9.4, 'loan against property': 9.9, agriculture: 9.1, 'commercial vehicle': 10.1, 'consumer durable': 13.0, 'credit card': 3.3, medical: 12.0, wedding: 12.4, travel: 10.9, 'two wheeler': 9.9, construction: 9.5, plot: 10.1, custom: 10.1 },
+        'Axis Bank': { home: 8.5, personal: 10.9, car: 9.0, bike: 9.5, education: 9.3, gold: 9.6, business: 12.0, mortgage: 9.7, 'loan against property': 10.3, agriculture: 9.5, 'commercial vehicle': 10.6, 'consumer durable': 13.3, 'credit card': 3.6, medical: 12.3, wedding: 12.9, travel: 11.3, 'two wheeler': 10.3, construction: 10.0, plot: 10.6, custom: 10.6 },
+        'Other / Custom': { home: 9.0, personal: 11.0, car: 9.5, bike: 10.0, education: 9.8, gold: 10.0, business: 12.2, mortgage: 10.0, 'loan against property': 10.5, agriculture: 9.8, 'commercial vehicle': 10.8, 'consumer durable': 13.5, 'credit card': 3.8, medical: 12.5, wedding: 13.0, travel: 11.5, 'two wheeler': 10.5, construction: 10.2, plot: 10.8, custom: 10.8 }
+      };
+      let currentSchedule = [];
+      let currentPage = 1;
+      const pageSize = 12;
+      let pieChart;
+      let lineChart;
+
+      function toNumber(value) {
+        if (value === null || value === undefined || value === '') return 0;
+        return Number(String(value).replace(/[^0-9.\-]/g, '')) || 0;
+      }
+
+      function formatCurrency(value) {
+        const safe = Number(value || 0);
+        return new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(safe);
+      }
+
+      function formatIndian(value) {
+        const safe = Number(value || 0);
+        return new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 }).format(safe);
+      }
+
+      function formatInputValue(value) {
+        const safe = Number(value || 0);
+        return safe.toLocaleString('en-IN');
+      }
+
+      function normalizeLoanType(value) {
+        return String(value || '').trim().toLowerCase();
+      }
+
+      function getPresetRate(bank, loanType) {
+        const lookupBank = bank || 'Other / Custom';
+        const normalizedLoanType = normalizeLoanType(loanType).replace(/\s+/g, ' ');
+        const preset = bankPresets[lookupBank] || bankPresets['Other / Custom'];
+        const keyMap = {
+          'home loan': 'home',
+          'personal loan': 'personal',
+          'car loan': 'car',
+          'bike loan': 'bike',
+          'education loan': 'education',
+          'gold loan': 'gold',
+          'business loan': 'business',
+          'mortgage loan': 'mortgage',
+          'loan against property': 'loan against property',
+          'agriculture loan': 'agriculture',
+          'commercial vehicle loan': 'commercial vehicle',
+          'consumer durable loan': 'consumer durable',
+          'credit card emi': 'credit card',
+          'medical loan': 'medical',
+          'wedding loan': 'wedding',
+          'travel loan': 'travel',
+          'two wheeler loan': 'two wheeler',
+          'construction loan': 'construction',
+          'plot loan': 'plot',
+          'custom loan': 'custom'
+        };
+        const key = keyMap[normalizedLoanType] || 'custom';
+        return preset[key] || preset.custom || 10;
+      }
+
+      function calculateEmi(loanAmount, annualRate, totalMonths) {
+        const principal = Math.max(0, loanAmount);
+        const monthlyRate = annualRate / 100 / 12;
+        if (monthlyRate === 0 || totalMonths <= 0) {
+          return { emi: principal / (totalMonths || 1), totalInterest: 0, totalAmount: principal };
+        }
+        const numerator = principal * monthlyRate * Math.pow(1 + monthlyRate, totalMonths);
+        const denominator = Math.pow(1 + monthlyRate, totalMonths) - 1;
+        const emi = numerator / denominator;
+        const totalAmount = emi * totalMonths;
+        const totalInterest = totalAmount - principal;
+        return { emi, totalInterest, totalAmount };
+      }
+
+      function buildSchedule(loanAmount, annualRate, totalMonths, processingFee, downPayment) {
+        const effectivePrincipal = Math.max(0, loanAmount - downPayment);
+        const effectiveLoanAmount = effectivePrincipal + processingFee;
+        const result = calculateEmi(effectiveLoanAmount, annualRate, totalMonths);
+        const monthlyRate = annualRate / 100 / 12;
+        const schedule = [];
+        let openingBalance = effectiveLoanAmount;
+        let totalPrincipalPaid = 0;
+        let totalInterestPaid = 0;
+
+        for (let i = 1; i <= totalMonths; i += 1) {
+          let interest = openingBalance * monthlyRate;
+          let principal = result.emi - interest;
+          if (i === totalMonths) {
+            principal = openingBalance;
+            interest = result.emi - principal;
+          }
+          if (principal < 0) principal = 0;
+          if (interest < 0) interest = 0;
+          const closingBalance = Math.max(0, openingBalance - principal);
+          totalPrincipalPaid += principal;
+          totalInterestPaid += interest;
+          schedule.push({
+            month: i,
+            openingBalance,
+            principal,
+            interest,
+            emi: result.emi,
+            closingBalance
+          });
+          openingBalance = closingBalance;
+        }
+
+        return { schedule, result, totalPrincipalPaid, totalInterestPaid };
+      }
+
+      function calculateLoan() {
+        const amount = Math.max(0, toNumber(loanAmountInput.value));
+        const annualRate = Math.max(0, toNumber(interestRateInput.value));
+        const tenureValue = toNumber(tenureInput.value);
+        const processingFee = Math.max(0, toNumber(processingFeeInput.value));
+        const downPayment = Math.max(0, toNumber(downPaymentInput.value));
+        // If tenure is empty or zero, allow user to edit without forcing a minimum. Show placeholders and clear charts.
+        if (!tenureValue || tenureValue <= 0) {
+          emiOutput.textContent = '—';
+          totalAmountOutput.textContent = '—';
+          interestOutput.textContent = '—';
+          principalOutput.textContent = '—';
+          interestPercentOutput.textContent = '—';
+          endDateOutput.textContent = '—';
+          installmentsOutput.textContent = '0';
+          currentSchedule = [];
+          renderSchedule();
+          if (pieChart) { pieChart.destroy(); pieChart = null; }
+          if (lineChart) { lineChart.destroy(); lineChart = null; }
+          return { result: null, schedule: [], totalMonths: 0, endDate: null };
+        }
+        const totalMonths = tenureValue; // months-only
+        const { schedule, result } = buildSchedule(amount, annualRate, totalMonths, processingFee, downPayment);
+        const totalAmount = result.totalAmount;
+        const totalInterest = result.totalInterest;
+        const principalAmount = Math.max(0, amount - downPayment);
+        const endDate = new Date();
+        endDate.setMonth(endDate.getMonth() + totalMonths);
+        const monthName = endDate.toLocaleString('en-IN', { month: 'long', year: 'numeric' });
+
+        emiOutput.textContent = formatCurrency(result.emi);
+        totalAmountOutput.textContent = formatCurrency(totalAmount);
+        interestOutput.textContent = formatCurrency(totalInterest);
+        principalOutput.textContent = formatCurrency(principalAmount);
+        interestPercentOutput.textContent = `${((totalInterest / Math.max(1, principalAmount)) * 100).toFixed(2)}%`;
+        endDateOutput.textContent = monthName;
+        installmentsOutput.textContent = totalMonths;
+
+        currentSchedule = schedule;
+        renderSchedule();
+        renderCharts();
+        return { result, schedule, totalMonths, endDate };
+      }
+
+      function renderCharts() {
+        if (!currentSchedule.length) {
+          return;
+        }
+        const principal = currentSchedule[0].openingBalance - currentSchedule[currentSchedule.length - 1].closingBalance;
+        const interest = currentSchedule.reduce((acc, item) => acc + item.interest, 0);
+        if (pieChart) pieChart.destroy();
+        if (lineChart) lineChart.destroy();
+        pieChart = new Chart(pieChartCanvas, {
+          type: 'doughnut',
+          data: {
+            labels: ['Principal', 'Interest'],
+            datasets: [{ data: [principal, interest], backgroundColor: ['#1e3a8a', '#d4af37'] }]
+          },
+          options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+        });
+
+        const labels = currentSchedule.filter((_, index) => index % Math.max(1, Math.floor(currentSchedule.length / 12)) === 0).map((item) => `M${item.month}`);
+        const balanceSeries = labels.map((_, index) => currentSchedule[index * Math.max(1, Math.floor(currentSchedule.length / 12))]?.closingBalance || 0);
+        const interestSeries = labels.map((_, index) => currentSchedule[index * Math.max(1, Math.floor(currentSchedule.length / 12))]?.interest || 0);
+        const principalSeries = labels.map((_, index) => currentSchedule[index * Math.max(1, Math.floor(currentSchedule.length / 12))]?.principal || 0);
+        lineChart = new Chart(lineChartCanvas, {
+          type: 'line',
+          data: {
+            labels,
+            datasets: [
+              { label: 'Outstanding Balance', data: balanceSeries, borderColor: '#1e3a8a', backgroundColor: 'rgba(30,58,138,0.15)', fill: true, tension: 0.35 },
+              { label: 'Interest Paid', data: interestSeries, borderColor: '#d4af37', backgroundColor: 'rgba(212,175,55,0.18)', fill: true, tension: 0.35 },
+              { label: 'Principal Paid', data: principalSeries, borderColor: '#16a34a', backgroundColor: 'rgba(22,163,74,0.18)', fill: true, tension: 0.35 }
+            ]
+          },
+          options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+        });
+      }
+
+      function getFilteredRows() {
+        const query = scheduleSearch.value.trim().toLowerCase();
+        if (!query) return currentSchedule;
+        return currentSchedule.filter((row) => {
+          return `${row.month}`.includes(query) || formatCurrency(row.closingBalance).toLowerCase().includes(query);
+        });
+      }
+
+      function renderSchedule() {
+        const rows = getFilteredRows();
+        const totalPages = Math.max(1, Math.ceil(rows.length / pageSize));
+        currentPage = Math.min(currentPage, totalPages);
+        const startIndex = (currentPage - 1) * pageSize;
+        const visibleRows = rows.slice(startIndex, startIndex + pageSize);
+        amortizationBody.innerHTML = '';
+        if (!visibleRows.length) {
+          amortizationBody.innerHTML = '<tr><td colspan="6" class="px-3 py-4 text-center">No schedule rows match your search.</td></tr>';
+          paginationControls.innerHTML = '';
+          return;
+        }
+        visibleRows.forEach((row) => {
+          const tr = document.createElement('tr');
+          tr.innerHTML = `
+            <td class="px-3 py-3">${row.month}</td>
+            <td class="px-3 py-3">${formatCurrency(row.openingBalance)}</td>
+            <td class="px-3 py-3">${formatCurrency(row.principal)}</td>
+            <td class="px-3 py-3">${formatCurrency(row.interest)}</td>
+            <td class="px-3 py-3">${formatCurrency(row.emi)}</td>
+            <td class="px-3 py-3">${formatCurrency(row.closingBalance)}</td>
+          `;
+          amortizationBody.appendChild(tr);
+        });
+        paginationControls.innerHTML = `
+          <div class="text-sm text-emi-600">Showing ${startIndex + 1}-${Math.min(startIndex + pageSize, rows.length)} of ${rows.length}</div>
+          <div class="flex gap-2">
+            <button type="button" data-page="prev" class="rounded-2xl border border-slate-300 bg-white px-3 py-2 text-sm">Prev</button>
+            <button type="button" data-page="next" class="rounded-2xl border border-slate-300 bg-white px-3 py-2 text-sm">Next</button>
+          </div>
+        `;
+        paginationControls.querySelector('[data-page="prev"]').addEventListener('click', () => {
+          if (currentPage > 1) {
+            currentPage -= 1;
+            renderSchedule();
+          }
+        });
+        paginationControls.querySelector('[data-page="next"]').addEventListener('click', () => {
+          if (currentPage < totalPages) {
+            currentPage += 1;
+            renderSchedule();
+          }
+        });
+      }
+
+      function downloadCsv() {
+        if (!currentSchedule.length) return;
+        const header = ['Month', 'Opening Balance', 'Principal', 'Interest', 'EMI', 'Closing Balance'];
+        const rows = currentSchedule.map((row) => [row.month, row.openingBalance, row.principal, row.interest, row.emi, row.closingBalance]);
+        const csvContent = [header, ...rows].map((values) => values.map((value) => `"${String(value).replace(/"/g, '""')}"`).join(',')).join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'emi-schedule.csv';
+        link.click();
+        URL.revokeObjectURL(link.href);
+      }
+
+      function downloadExcel() {
+        if (!currentSchedule.length) return;
+        const rows = [
+          ['Month', 'Opening Balance', 'Principal', 'Interest', 'EMI', 'Closing Balance'],
+          ...currentSchedule.map((row) => [row.month, row.openingBalance, row.principal, row.interest, row.emi, row.closingBalance])
+        ];
+        const xmlRows = rows.map((row) => `<row>${row.map((cell) => `<c t="inlineStr"><is><t>${String(cell).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</t></is></c>`).join('')}</row>`).join('');
+        const workbook = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"><sheetData>${xmlRows}</sheetData></workbook>`;
+        const blob = new Blob([workbook], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'emi-schedule.xlsx';
+        link.click();
+        URL.revokeObjectURL(link.href);
+      }
+
+      function formatValueAndSync(input, slider, display, formatType) {
+        const raw = toNumber(input.value);
+        if (display) {
+          display.textContent = formatType === 'currency' ? formatCurrency(raw) : `${raw.toFixed(1)}%`;
+        }
+        slider.value = Math.min(slider.max, Math.max(slider.min, raw));
+        if (formatType === 'currency') {
+          input.value = formatInputValue(raw);
+        }
+      }
+
+      function handleAmountInput() {
+        formatValueAndSync(loanAmountInput, loanAmountSlider, loanAmountDisplay, 'currency');
+      }
+
+      function handleRateInput() {
+        formatValueAndSync(interestRateInput, interestRateSlider, interestRateDisplay, 'rate');
+      }
+
+      function handleTenureInput() {
+        const rawStr = String(tenureInput.value).trim();
+        const raw = toNumber(rawStr);
+        // Allow the user to clear the field entirely (empty string). Only synchronize slider when a positive number is present.
+        if (rawStr === '' || raw <= 0) {
+          // don't clobber the user's empty input; leave slider as-is
+          return;
+        }
+        const sanitized = Math.min(Math.max(Number(raw), Number(tenureSlider.min)), Number(tenureSlider.max));
+        tenureInput.value = String(sanitized);
+        tenureSlider.value = String(sanitized);
+      }
+
+      function syncPresetRate() {
+        const bank = bankName.value || 'Other / Custom';
+        const presetRate = getPresetRate(bank, loanType.value);
+        interestRateInput.value = presetRate.toFixed(1);
+        interestRateSlider.value = presetRate.toFixed(1);
+        interestRateDisplay.textContent = `${presetRate.toFixed(1)}%`;
+      }
+
+      function resetForm() {
+        loanType.value = 'Home Loan';
+        bankName.value = 'SBI';
+        loanAmountInput.value = '1000000';
+        loanAmountSlider.value = '1000000';
+        interestRateInput.value = '8.5';
+        interestRateSlider.value = '8.5';
+        tenureInput.value = '240';
+        tenureSlider.value = '240';
+        processingFeeInput.value = '0';
+        downPaymentInput.value = '0';
+        loanAmountDisplay.textContent = '₹10,00,000';
+        interestRateDisplay.textContent = '8.5%';
+        calculateLoan();
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        calculateLoan();
+      });
+
+      loanAmountInput.addEventListener('input', handleAmountInput);
+      loanAmountSlider.addEventListener('input', function () {
+        loanAmountInput.value = String(this.value);
+        handleAmountInput();
+      });
+      interestRateInput.addEventListener('input', handleRateInput);
+      interestRateSlider.addEventListener('input', function () {
+        interestRateInput.value = String(this.value);
+        handleRateInput();
+      });
+      tenureInput.addEventListener('input', handleTenureInput);
+      tenureSlider.addEventListener('input', function () {
+        tenureInput.value = String(this.value);
+        handleTenureInput();
+      });
+      // tenure is months-only now; no unit selector
+      loanType.addEventListener('change', syncPresetRate);
+      bankName.addEventListener('change', syncPresetRate);
+      processingFeeInput.addEventListener('input', calculateLoan);
+      downPaymentInput.addEventListener('input', calculateLoan);
+      resetBtn.addEventListener('click', resetForm);
+      downloadScheduleBtn.addEventListener('click', downloadCsv);
+      csvBtn.addEventListener('click', downloadCsv);
+      excelBtn.addEventListener('click', downloadExcel);
+      printBtn.addEventListener('click', () => window.print());
+      printScheduleBtn.addEventListener('click', () => window.print());
+      scheduleSearch.addEventListener('input', () => {
+        currentPage = 1;
+        renderSchedule();
+      });
+      shareBtn.addEventListener('click', async function () {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, text: 'Check this EMI calculator', url: window.location.href });
+          } catch (error) {
+            console.info('Share cancelled');
+          }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          alert('Link copied to clipboard.');
+        }
+      });
+      copyLinkBtn.addEventListener('click', async function () {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          alert('Link copied to clipboard.');
+        } catch (error) {
+          console.info('Copy failed');
+        }
+      });
+      compareBtn.addEventListener('click', function () {
+        const amountA = Math.max(0, toNumber(document.getElementById('compare-a-amount').value));
+        const rateA = Math.max(0, toNumber(document.getElementById('compare-a-rate').value));
+        const tenureA = toNumber(document.getElementById('compare-a-tenure').value);
+        const amountB = Math.max(0, toNumber(document.getElementById('compare-b-amount').value));
+        const rateB = Math.max(0, toNumber(document.getElementById('compare-b-rate').value));
+        const tenureB = toNumber(document.getElementById('compare-b-tenure').value);
+        // Ensure both tenures are present (months). If either is empty/zero, prompt user to enter values.
+        if (!tenureA || tenureA <= 0 || !tenureB || tenureB <= 0) {
+          compareOutput.innerHTML = '<div class="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-amber-800">Please enter tenure (months) for both scenarios to compare.</div>';
+          return;
+        }
+        const monthsA = tenureA;
+        const monthsB = tenureB;
+        const emiA = calculateEmi(amountA, rateA, monthsA).emi;
+        const emiB = calculateEmi(amountB, rateB, monthsB).emi;
+        compareOutput.innerHTML = `
+          <div class="grid gap-4 md:grid-cols-2">
+            <div class="rounded-2xl border border-slate-200 bg-white p-4"><h4 class="font-semibold text-emi-900">Scenario A</h4><p class="mt-2">EMI: ${formatCurrency(emiA)}</p><p>Tenure: ${tenureA} months</p><p>Rate: ${rateA}%</p></div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-4"><h4 class="font-semibold text-emi-900">Scenario B</h4><p class="mt-2">EMI: ${formatCurrency(emiB)}</p><p>Tenure: ${tenureB} months</p><p>Rate: ${rateB}%</p></div>
+          </div>
+          <div class="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-emerald-800">Difference: ${formatCurrency(Math.abs(emiA - emiB))} per month.</div>
+        `;
+      });
+
+      syncPresetRate();
+      calculateLoan();
+    })();
+  </script>
+</body>
+</html>
