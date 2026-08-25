@@ -2,26 +2,110 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rajcalendar.in/</loc>
-    <lastmod>2026-04-17T00:00:00Z</lastmod>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://rajcalendar.in/pages/holidays-guide.html</loc>
-    <lastmod>2026-04-17T00:00:00Z</lastmod>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rajcalendar.in/pages/faq.html</loc>
-    <lastmod>2026-04-17T00:00:00Z</lastmod>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajcalendar.in/pages/about.html</loc>
-    <lastmod>2026-04-17T00:00:00Z</lastmod>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
     <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/index.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/rajasthan-ras-exam-2026-complete-guide.html</loc>
+    <lastmod>2026-07-09T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/rajasthan-basic-computer-instructor-guide.html</loc>
+    <lastmod>2026-07-09T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/rajasthan-holiday-planning-guide.html</loc>
+    <lastmod>2026-07-01T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/official-holiday-types-explained.html</loc>
+    <lastmod>2026-06-20T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/festival-calendar-tips.html</loc>
+    <lastmod>2026-05-25T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/utility-tools.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/qr-code-generator.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/age-calculator.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/emi-calculator.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/contact.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/privacy-policy.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/terms-conditions.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/disclaimer.html</loc>
+    <lastmod>2026-08-25T00:00:00Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
