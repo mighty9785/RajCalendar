@@ -4,9 +4,7 @@
    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7563457181497151" crossorigin="anonymous"></script>
-   <script async custom-element="amp-auto-ads"
-        src="https://cdn.ampproject.org/v0/amp-auto-ads-0.1.js">
-</script>
+
     
     <!-- SEO Meta Tags -->
     <title>Rajasthan Government Calendar 2026 - Official Holidays & Dates</title>
@@ -204,6 +202,7 @@
       "inLanguage": ["en", "hi"]
     }
     </script>
+    <script src="js/ads.js"></script>
 </head>
 <body class="bg-raj-sand text-gray-800 font-sans smooth-scroll antialiased selection:bg-raj-pink selection:text-white flex flex-col min-h-screen">
 
@@ -213,10 +212,6 @@
     
 
     <div id="header-container"></div>
-
-   <amp-auto-ads type="adsense"
-        data-ad-client="ca-pub-7563457181497151">
-</amp-auto-ads>
 
    <div class="ad-slot ad-slot--anchor" id="anchor-ad">
       <ins class="adsbygoogle"
@@ -751,35 +746,6 @@
 </script>
     <script src="js/components.js" defer></script>
 
-    <!-- Lazy-load below-the-fold AdSense units to protect LCP/CLS -->
-    <script>
-    (function () {
-        function loadAd(container) {
-            var ins = container.querySelector('ins.adsbygoogle');
-            if (!ins || ins.dataset.loaded) return;
-            ins.dataset.loaded = 'true';
-            (window.adsbygoogle = window.adsbygoogle || []).push({});
-        }
-
-        var lazySlots = document.querySelectorAll('[data-lazy-ad]');
-
-        if (!('IntersectionObserver' in window)) {
-            lazySlots.forEach(loadAd);
-            return;
-        }
-
-        var io = new IntersectionObserver(function (entries, obs) {
-            entries.forEach(function (entry) {
-                if (entry.isIntersecting) {
-                    loadAd(entry.target);
-                    obs.unobserve(entry.target);
-                }
-            });
-        }, { rootMargin: '200px 0px' });
-
-        lazySlots.forEach(function (el) { io.observe(el); });
-    })();
-    </script>
 </body>
 
 </html>

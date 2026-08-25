@@ -111,7 +111,10 @@
     var chevron = document.getElementById('desktop-papers-chevron');
     if (!wrapper || !btn || !menu || !chevron) return;
 
+    var closeTimer = null;
+
     function openMenu() {
+      clearTimeout(closeTimer);
       menu.classList.remove('hidden');
       chevron.style.transform = 'rotate(180deg)';
     }
@@ -119,18 +122,24 @@
       menu.classList.add('hidden');
       chevron.style.transform = '';
     }
+    function scheduleClose() {
+      closeTimer = setTimeout(closeMenu, 180);
+    }
 
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
       if (menu.classList.contains('hidden')) openMenu(); else closeMenu();
     });
 
+    btn.addEventListener('mouseenter', openMenu);
+    btn.addEventListener('mouseleave', scheduleClose);
+
+    menu.addEventListener('mouseenter', openMenu);
+    menu.addEventListener('mouseleave', scheduleClose);
+
     document.addEventListener('click', function (e) {
       if (!wrapper.contains(e.target)) closeMenu();
     });
-
-    wrapper.addEventListener('mouseenter', openMenu);
-    wrapper.addEventListener('mouseleave', closeMenu);
   }
 
   function initExamPapersAccordion() {
