@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7563457181497151" crossorigin="anonymous"></script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GST Calculator Online — Add or Remove GST | RajCalendar</title>
+  <meta name="description" content="Free GST Calculator — instantly add or remove GST (5%, 12%, 18%, 28% or custom rate) from any amount. See CGST, SGST, and IGST breakdown. Fast, private, mobile-friendly.">
+  <meta name="keywords" content="GST Calculator, GST Calculator Online, GST Calculator India, Add GST, Remove GST, CGST SGST Calculator, GST Percentage Calculator, Reverse GST Calculator, GST Amount Calculator, 18 percent GST Calculator, 12 percent GST Calculator, 28 percent GST Calculator, 5 percent GST Calculator">
+  <meta name="author" content="Rajasthan Calendar">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://rajcalendar.in/pages/gst-calculator.html">
+  <meta name="theme-color" content="#f8f3ea">
+  <meta property="og:site_name" content="Rajasthan Calendar">
+  <meta property="og:title" content="GST Calculator Online — Add or Remove GST | RajCalendar">
+  <meta property="og:description" content="Free GST Calculator — instantly add or remove GST (5%, 12%, 18%, 28% or custom rate) from any amount. See CGST, SGST, and IGST breakdown.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rajcalendar.in/pages/gst-calculator.html">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="GST Calculator Online — Add or Remove GST | RajCalendar">
+  <meta property="twitter:description" content="Free GST Calculator — instantly add or remove GST from any amount with a full CGST/SGST/IGST breakdown.">
+  <link rel="icon" href="/assets/favicon.ico">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--raj-royal:#1e3a8a;--raj-pink:#e11d48;--raj-gold:#d4af37;--raj-sand:#f8f3ea}
+    body{font-family:Inter, Noto Sans, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--raj-sand); color:#0f172a}
+    .card{background:#fff;border:1px solid #e6eef8;border-radius:16px;box-shadow:0 10px 26px rgba(15,23,42,0.06)}
+    .stat{font-weight:700;color:var(--raj-royal)}
+    .muted{color:#475569}
+    .badge{display:inline-flex;padding:.35rem .6rem;border-radius:999px;font-weight:600}
+    .rate-btn.active{background:var(--raj-royal);color:#fff}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body class="site-shell bg-raj-sand text-gray-800">
+  <a class="sr-only" href="#main">Skip to content</a>
+  <div id="header-container"></div>
+  <main id="main" class="max-w-6xl mx-auto p-4 sm:p-6 lg:p-10">
+    <nav aria-label="Breadcrumb" class="mb-4 text-sm muted"><ol class="flex items-center gap-2"><li><a href="/" class="text-raj-royal font-semibold">Home</a></li><li aria-hidden> / </li><li><a href="utility-tools.html" class="text-raj-royal font-semibold">Utility Tools</a></li><li aria-hidden> / </li><li>GST Calculator</li></ol></nav>
+
+    <header class="card p-6 md:p-8 mb-6">
+      <div class="md:flex md:items-center md:justify-between">
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold">GST Calculator Online</h1>
+          <p class="mt-2 text-sm muted">Add or remove GST from any amount instantly, with a full CGST, SGST, and IGST breakdown — private, fast, and browser-based.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="badge bg-emerald-50 text-emerald-700">Free Forever</span>
+            <span class="badge bg-blue-50 text-raj-royal">Instant Calculation</span>
+            <span class="badge bg-slate-50 text-slate-700">Privacy First</span>
+            <span class="badge bg-amber-50 text-amber-700">Mobile Friendly</span>
+          </div>
+        </div>
+        <div class="mt-4 md:mt-0 md:ml-6 flex gap-3">
+          <button id="share-btn" type="button" class="px-4 py-2 bg-raj-royal text-white rounded-2xl">Share</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid gap-6 lg:grid-cols-[1fr_420px]">
+      <div>
+        <div class="card p-5 md:p-6 mb-6" aria-labelledby="calculator-heading">
+          <h2 id="calculator-heading" class="text-lg font-semibold">Calculate GST</h2>
+          <p class="text-sm muted mt-1">Choose whether to add GST to a base amount or remove GST from a total that already includes it.</p>
+
+          <div class="mt-4 grid sm:grid-cols-2 gap-2">
+            <button class="mode-btn p-3 card text-left active" data-mode="add">Add GST (Exclusive → Inclusive)</button>
+            <button class="mode-btn p-3 card text-left" data-mode="remove">Remove GST (Inclusive → Exclusive)</button>
+          </div>
+
+          <form id="gst-form" class="mt-6 space-y-4" onsubmit="return false;">
+            <div>
+              <label for="amount" class="block text-sm font-medium" id="amount-label">Base amount (₹)</label>
+              <input id="amount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 10000" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white" aria-required="true">
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium">GST rate</label>
+              <div class="mt-2 flex flex-wrap gap-2">
+                <button type="button" class="rate-btn active px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="5">5%</button>
+                <button type="button" class="rate-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="12">12%</button>
+                <button type="button" class="rate-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="18">18%</button>
+                <button type="button" class="rate-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="28">28%</button>
+              </div>
+              <div class="mt-2">
+                <label for="custom-rate" class="block text-xs muted">Or enter a custom rate (%)</label>
+                <input id="custom-rate" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 3" class="w-full mt-1 p-3 rounded-2xl border border-slate-200 bg-white">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium">Supply type</label>
+              <div class="mt-2 flex flex-wrap gap-2">
+                <button type="button" class="supply-btn active px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-supply="intra">Intra-state (CGST + SGST)</button>
+                <button type="button" class="supply-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-supply="inter">Inter-state (IGST)</button>
+              </div>
+            </div>
+
+            <div class="flex gap-3">
+              <button id="calc-btn" type="button" class="px-5 py-3 bg-raj-royal text-white rounded-2xl font-semibold">Calculate</button>
+              <button id="reset-btn" type="button" class="px-5 py-3 card font-semibold">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card p-5 md:p-6" aria-live="polite">
+          <h3 class="text-lg font-semibold">Result</h3>
+          <div id="result-content" class="mt-3">
+            <p class="muted">No calculation yet. Enter an amount and press Calculate.</p>
+          </div>
+          <div id="result-actions" class="mt-3 hidden"></div>
+        </div>
+
+        <div class="card p-4 mt-4">
+          <h4 class="font-semibold">Trust & Privacy</h4>
+          <ul class="mt-2 text-sm muted list-disc pl-5">
+            <li>All calculations run locally in your browser.</li>
+            <li>We do not store your amounts or personal data.</li>
+            <li>Secure, fast, and private.</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7563457181497151"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-format="autorelaxed"
+     data-ad-client="ca-pub-7563457181497151"
+     data-ad-slot="6813732034"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+    <section class="mt-8 card p-6 md:p-8">
+      <h2 class="text-xl font-semibold">FAQs</h2>
+      <div id="faq-list" class="mt-4 space-y-3">
+        <!-- FAQs will be injected by JS for schema and content parity -->
+      </div>
+    </section>
+
+    <footer class="mt-8 text-sm muted">© RajCalendar — All calculations are local to your browser.</footer>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <!-- JSON-LD: WebSite, WebPage, FAQPage, BreadcrumbList, Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://rajcalendar.in/pages/gst-calculator.html#webpage",
+        "url": "https://rajcalendar.in/pages/gst-calculator.html",
+        "name": "GST Calculator Online — Add or Remove GST | RajCalendar",
+        "description": "Free GST Calculator — instantly add or remove GST from any amount with a CGST, SGST, and IGST breakdown.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://rajcalendar.in/"},
+          {"@type": "ListItem", "position": 2, "name": "Utility Tools", "item": "https://rajcalendar.in/pages/utility-tools.html"},
+          {"@type": "ListItem", "position": 3, "name": "GST Calculator", "item": "https://rajcalendar.in/pages/gst-calculator.html"}
+        ]
+      },
+      {
+        "@type": "Organization",
+        "name": "Rajasthan Calendar",
+        "url": "https://rajcalendar.in/"
+      }
+    ]
+  }
+  </script>
+
+  <script>
+  (function(){
+    const $ = (id) => document.getElementById(id);
+    const amountEl = $('amount');
+    const customRateEl = $('custom-rate');
+    const amountLabel = $('amount-label');
+    const calcBtn = $('calc-btn');
+    const resetBtn = $('reset-btn');
+    const resultContent = $('result-content');
+    const modeBtns = document.querySelectorAll('.mode-btn');
+    const rateBtns = document.querySelectorAll('.rate-btn');
+    const supplyBtns = document.querySelectorAll('.supply-btn');
+
+    let mode = 'add';
+    let rate = 5;
+    let supply = 'intra';
+
+    modeBtns.forEach(btn => btn.addEventListener('click', () => {
+      modeBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      mode = btn.dataset.mode;
+      amountLabel.textContent = mode === 'add' ? 'Base amount (₹) — GST excluded' : 'Total amount (₹) — GST included';
+    }));
+
+    rateBtns.forEach(btn => btn.addEventListener('click', () => {
+      rateBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      rate = parseFloat(btn.dataset.rate);
+      customRateEl.value = '';
+    }));
+
+    customRateEl.addEventListener('input', () => {
+      if (customRateEl.value !== '') {
+        rateBtns.forEach(b => b.classList.remove('active'));
+        rate = parseFloat(customRateEl.value) || 0;
+      }
+    });
+
+    supplyBtns.forEach(btn => btn.addEventListener('click', () => {
+      supplyBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      supply = btn.dataset.supply;
+    }));
+
+    function fmt(n){
+      return '₹' + n.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    }
+
+    function clearResult(){
+      resultContent.innerHTML = '<p class="muted">No calculation yet. Enter an amount and press Calculate.</p>';
+      $('result-actions').classList.add('hidden');
+    }
+
+    function compute(){
+      const amt = parseFloat(amountEl.value);
+      if (!amt || amt <= 0){ alert('Please enter a valid amount'); return; }
+      const r = rate;
+      let base, gstAmount, gross;
+      if (mode === 'add'){
+        base = amt;
+        gstAmount = base * (r / 100);
+        gross = base + gstAmount;
+      } else {
+        gross = amt;
+        base = gross / (1 + r / 100);
+        gstAmount = gross - base;
+      }
+
+      const half = gstAmount / 2;
+      const html = [];
+      html.push('<div class="grid grid-cols-2 gap-3">');
+      html.push(`<div class="p-3 card"><div class="muted text-xs">Base amount</div><div class="text-lg stat">${fmt(base)}</div></div>`);
+      html.push(`<div class="p-3 card"><div class="muted text-xs">GST rate</div><div class="text-lg stat">${r}%</div></div>`);
+      html.push(`<div class="p-3 card"><div class="muted text-xs">Total GST</div><div class="text-lg stat">${fmt(gstAmount)}</div></div>`);
+      html.push(`<div class="p-3 card"><div class="muted text-xs">Total amount</div><div class="text-lg stat">${fmt(gross)}</div></div>`);
+      html.push('</div>');
+
+      html.push('<div class="mt-3">');
+      if (supply === 'intra'){
+        html.push(`<div class="muted">CGST (${(r/2).toFixed(2)}%): <strong>${fmt(half)}</strong></div>`);
+        html.push(`<div class="muted mt-1">SGST (${(r/2).toFixed(2)}%): <strong>${fmt(half)}</strong></div>`);
+      } else {
+        html.push(`<div class="muted">IGST (${r}%): <strong>${fmt(gstAmount)}</strong></div>`);
+      }
+      html.push('</div>');
+
+      html.push('<div class="mt-4 flex gap-2">');
+      html.push('<button id="share-result" class="px-3 py-2 bg-raj-royal text-white rounded-2xl">Share</button>');
+      html.push('<button id="copy-result" class="px-3 py-2 card font-semibold">Copy</button>');
+      html.push('</div>');
+
+      resultContent.innerHTML = html.join('');
+      $('result-actions').classList.remove('hidden');
+
+      const shareBtnLocal = $('share-result');
+      if (shareBtnLocal) shareBtnLocal.addEventListener('click', () => {
+        const text = `GST on ${fmt(base)} at ${r}%: ${fmt(gstAmount)} (Total: ${fmt(gross)}) — via RajCalendar`;
+        if (navigator.share){ navigator.share({ title: 'GST Calculator — RajCalendar', text, url: window.location.href }); }
+        else { navigator.clipboard.writeText(text); alert('Result copied to clipboard'); }
+      });
+      const copyBtnLocal = $('copy-result');
+      if (copyBtnLocal) copyBtnLocal.addEventListener('click', () => {
+        navigator.clipboard.writeText(resultContent.innerText).then(() => alert('Copied results to clipboard'));
+      });
+    }
+
+    calcBtn.addEventListener('click', compute);
+    resetBtn.addEventListener('click', () => { $('gst-form').reset(); clearResult(); });
+    const shareBtn = $('share-btn');
+    if (shareBtn) shareBtn.addEventListener('click', () => {
+      if (navigator.share){ navigator.share({ title: 'GST Calculator — RajCalendar', text: 'Calculate GST instantly on RajCalendar', url: window.location.href }); }
+      else { navigator.clipboard.writeText(window.location.href); alert('Link copied to clipboard'); }
+    });
+
+    const FAQs = [
+      {q: 'How is GST calculated?', a: 'GST is calculated as a percentage of the base (taxable) amount. To add GST: GST amount = base amount × (rate / 100), then total = base + GST. To remove GST from a total: base = total / (1 + rate / 100).'},
+      {q: 'What are the standard GST rates in India?', a: 'The most common GST slabs are 5%, 12%, 18%, and 28%, depending on the category of goods or services. This calculator also supports a custom rate.'},
+      {q: 'What is the difference between CGST, SGST, and IGST?', a: 'For sales within the same state (intra-state), GST is split equally into CGST (Central GST) and SGST (State GST). For sales between different states (inter-state), IGST (Integrated GST) applies as a single combined rate.'},
+      {q: 'How do I remove GST from a total amount?', a: 'Switch to "Remove GST" mode, enter the GST-inclusive total, and select the rate. The calculator will show the original base amount and the GST portion separately.'},
+      {q: 'Is this GST calculator accurate for filing returns?', a: 'This tool is accurate for quick estimates and everyday calculations, but always verify figures against your GST return software or a tax professional before filing.'},
+      {q: 'Can I use a custom GST rate?', a: 'Yes — enter any percentage in the custom rate field and it will override the preset rate buttons.'},
+      {q: 'Is my data stored anywhere?', a: 'No. All calculations run locally in your browser and nothing is sent to a server or stored.'}
+    ];
+
+    const faqListEl = $('faq-list');
+    const faqSchema = [];
+    FAQs.forEach(f => {
+      const d = document.createElement('details');
+      d.className = 'rounded-2xl border border-slate-200 bg-white p-4';
+      const s = document.createElement('summary');
+      s.className = 'font-semibold';
+      s.textContent = f.q;
+      d.appendChild(s);
+      const p = document.createElement('p');
+      p.className = 'mt-3 muted';
+      p.textContent = f.a;
+      d.appendChild(p);
+      faqListEl.appendChild(d);
+      faqSchema.push({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}});
+    });
+
+    const ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqSchema};
+    const sld = document.createElement('script');
+    sld.type = 'application/ld+json';
+    sld.textContent = JSON.stringify(ld);
+    document.head.appendChild(sld);
+  })();
+  </script>
+  <script src="../js/components.js"></script>
+</body>
+</html>
