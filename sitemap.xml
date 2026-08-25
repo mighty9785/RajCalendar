@@ -103,6 +103,18 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://rajcalendar.in/articles/rajasthan-rpsc-old-exam-papers.html</loc>
+    <lastmod>2026-08-26T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/articles/rssb-rajasthan-old-exam-papers.html</loc>
+    <lastmod>2026-08-26T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rajcalendar.in/pages/terms-conditions.html</loc>
     <lastmod>2026-08-25T00:00:00Z</lastmod>
     <changefreq>yearly</changefreq>

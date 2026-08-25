@@ -94,10 +94,61 @@
             menu.classList.toggle('hidden');
           });
         }
+
+        initExamPapersDropdown();
+        initExamPapersAccordion();
       }
     } catch (error) {
       container.innerHTML = '<div class="p-4 text-sm text-red-600">Unable to load navigation. Please refresh the page.</div>';
       console.error(error);
+    }
+  }
+
+  function initExamPapersDropdown() {
+    var wrapper = document.getElementById('desktop-papers-dropdown');
+    var btn = document.getElementById('desktop-papers-btn');
+    var menu = document.getElementById('desktop-papers-menu');
+    var chevron = document.getElementById('desktop-papers-chevron');
+    if (!wrapper || !btn || !menu || !chevron) return;
+
+    function openMenu() {
+      menu.classList.remove('hidden');
+      chevron.style.transform = 'rotate(180deg)';
+    }
+    function closeMenu() {
+      menu.classList.add('hidden');
+      chevron.style.transform = '';
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (menu.classList.contains('hidden')) openMenu(); else closeMenu();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!wrapper.contains(e.target)) closeMenu();
+    });
+
+    wrapper.addEventListener('mouseenter', openMenu);
+    wrapper.addEventListener('mouseleave', closeMenu);
+  }
+
+  function initExamPapersAccordion() {
+    var btn = document.getElementById('mobile-papers-btn');
+    var submenu = document.getElementById('mobile-papers-submenu');
+    var chevron = document.getElementById('mobile-papers-chevron');
+    if (!btn || !submenu || !chevron) return;
+
+    btn.addEventListener('click', function () {
+      var isOpen = !submenu.classList.contains('hidden');
+      submenu.classList.toggle('hidden');
+      chevron.style.transform = isOpen ? '' : 'rotate(180deg)';
+    });
+
+    var currentPath = window.location.pathname;
+    if (currentPath.indexOf('rpsc-old-exam-papers') !== -1 || currentPath.indexOf('rssb-old-exam-papers') !== -1) {
+      submenu.classList.remove('hidden');
+      chevron.style.transform = 'rotate(180deg)';
     }
   }
 

@@ -12,11 +12,30 @@
         <span class="font-bold text-lg md:text-xl text-raj-royal tracking-tight">RajGov<span class="text-raj-pink">Calendar</span></span>
       </a>
 
+      <!-- DESKTOP NAV -->
       <div class="hidden md:flex items-center space-x-6 text-sm font-semibold">
         <a href="index.html#slider-section" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Current Month</a>
         <a href="pages/holidays-guide.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Holiday Guide</a>
         <a href="articles/index.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Articles</a>
-        <a href="articles/rajasthan-rpsc-old-exam-papers.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">RPSC Papers</a>
+
+        <!-- Exam Papers Dropdown -->
+        <div class="relative" id="desktop-papers-dropdown">
+          <button type="button" id="desktop-papers-btn" class="nav-link text-gray-600 hover:text-raj-pink transition-colors flex items-center gap-1 cursor-pointer">
+            Exam Papers
+            <svg class="w-3.5 h-3.5 transition-transform duration-200" id="desktop-papers-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div id="desktop-papers-menu" class="hidden absolute left-0 top-full mt-2 w-56 bg-white border border-gray-200 rounded-xl shadow-lg py-1 z-50">
+            <a href="articles/rajasthan-rpsc-old-exam-papers.html" data-nav-link class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-raj-pink hover:text-white transition-colors rounded-t-xl">
+              <i class="fa-solid fa-landmark w-5 text-center text-raj-pink hover:text-white transition-colors"></i>
+              <span>RPSC Papers</span>
+            </a>
+            <a href="articles/rssb-rajasthan-old-exam-papers.html" data-nav-link class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-raj-pink hover:text-white transition-colors rounded-b-xl">
+              <i class="fa-solid fa-building-columns w-5 text-center text-raj-pink hover:text-white transition-colors"></i>
+              <span>RSSB Papers</span>
+            </a>
+          </div>
+        </div>
+
         <a href="pages/utility-tools.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Utility Tools</a>
         <a href="Pdf/RajsathanGovernmentCalender2026.pdf" class="px-4 py-2 bg-raj-royal text-white rounded-lg hover:bg-raj-royal transition-colors shadow-md" target="_blank" rel="noopener noreferrer">Download PDF</a>
       </div>
@@ -27,6 +46,7 @@
     </div>
   </div>
 
+  <!-- MOBILE MENU -->
   <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute left-0 top-full w-full shadow-lg z-50">
     <div class="flex flex-col px-4 py-4 space-y-4 font-medium">
       <a href="index.html#slider-section" data-nav-link class="block text-gray-600 hover:text-raj-pink">Current Month</a>
@@ -34,7 +54,25 @@
       <a href="index.html#holidays" data-nav-link class="block text-gray-600 hover:text-raj-pink">Holidays</a>
       <a href="pages/holidays-guide.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Holiday Guide</a>
       <a href="articles/index.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Articles</a>
-      <a href="articles/rajasthan-rpsc-old-exam-papers.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">RPSC Exam Papers</a>
+
+      <!-- Exam Papers Accordion -->
+      <div>
+        <button type="button" id="mobile-papers-btn" class="w-full flex items-center justify-between text-gray-600 hover:text-raj-pink transition-colors cursor-pointer">
+          <span>Exam Papers</span>
+          <svg class="w-4 h-4 transition-transform duration-200" id="mobile-papers-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+        </button>
+        <div id="mobile-papers-submenu" class="hidden mt-2 ml-4 border-l-2 border-gray-100 pl-3 space-y-1">
+          <a href="articles/rajasthan-rpsc-old-exam-papers.html" data-nav-link class="flex items-center gap-2.5 py-2 text-sm text-gray-500 hover:text-raj-pink transition-colors">
+            <i class="fa-solid fa-landmark w-4 text-center text-gray-400"></i>
+            <span>RPSC Papers</span>
+          </a>
+          <a href="articles/rssb-rajasthan-old-exam-papers.html" data-nav-link class="flex items-center gap-2.5 py-2 text-sm text-gray-500 hover:text-raj-pink transition-colors">
+            <i class="fa-solid fa-building-columns w-4 text-center text-gray-400"></i>
+            <span>RSSB Papers</span>
+          </a>
+        </div>
+      </div>
+
       <a href="pages/faq.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">FAQ</a>
       <a href="pages/about.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">About</a>
       <a href="pages/utility-tools.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Utility Tools</a>
@@ -46,3 +84,4 @@
     </div>
   </div>
 </header>
+
