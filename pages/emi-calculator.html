@@ -314,10 +314,10 @@
                 </div>
 
                 <div class="flex flex-wrap gap-3">
-                  <button type="submit" class="inline-flex items-center justify-center rounded-2xl from-raj-royal to-blue-700 px-5 py-3 text-sm font-semibold shadow-lg transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-blue-200">
+                  <button type="submit" class="btn btn-primary">
                     <i class="fa-solid fa-calculator mr-2"></i>Calculate EMI
                   </button>
-                  <button type="button" id="reset-btn" class="inline-flex items-center justify-center rounded-2xl border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-emi-700 transition hover:border-raj-royal hover:text-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100">
+                  <button type="button" id="reset-btn" class="btn btn-outline">
                     <i class="fa-solid fa-rotate-left mr-2"></i>Reset
                   </button>
                   
@@ -429,7 +429,7 @@
           </div>
         </div>
         <div class="mt-5 flex flex-wrap gap-3">
-          <button type="button" id="compare-btn" class="rounded-2xl bg-orange-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-orange-700">Compare EMI</button>
+          <button type="button" id="compare-btn" class="btn btn-accent">Compare EMI</button>
         </div>
         <div id="compare-output" class="mt-5 rounded-2xl border border-blue-100 bg-white p-5 text-sm leading-8 text-emi-700 shadow-sm"></div>
       </section>
@@ -442,9 +442,9 @@
           </div>
           <div class="flex flex-wrap gap-3">
             <input id="schedule-search" type="search" placeholder="Search month or balance" class="rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm text-emi-800 shadow-sm focus:border-raj-royal focus:outline-none focus:ring-2 focus:ring-blue-100" aria-label="Search amortization schedule">
-            <button type="button" id="csv-btn" class="rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-emi-700">Download CSV</button>
-            <button type="button" id="excel-btn" class="rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-emi-700">Download Excel</button>
-            <button type="button" id="print-schedule-btn" class="rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-emi-700">Print</button>
+            <button type="button" id="csv-btn" class="btn btn-outline btn-sm">Download CSV</button>
+            <button type="button" id="excel-btn" class="btn btn-outline btn-sm">Download Excel</button>
+            <button type="button" id="print-schedule-btn" class="btn btn-outline btn-sm">Print</button>
           </div>
         </div>
         <div class="mt-5 overflow-x-auto">
@@ -953,8 +953,8 @@
         paginationControls.innerHTML = `
           <div class="text-sm text-emi-600">Showing ${startIndex + 1}-${Math.min(startIndex + pageSize, rows.length)} of ${rows.length}</div>
           <div class="flex gap-2">
-            <button type="button" data-page="prev" class="rounded-2xl border border-slate-300 bg-white px-3 py-2 text-sm">Prev</button>
-            <button type="button" data-page="next" class="rounded-2xl border border-slate-300 bg-white px-3 py-2 text-sm">Next</button>
+            <button type="button" data-page="prev" class="btn btn-ghost btn-sm">Prev</button>
+            <button type="button" data-page="next" class="btn btn-ghost btn-sm">Next</button>
           </div>
         `;
         paginationControls.querySelector('[data-page="prev"]').addEventListener('click', () => {

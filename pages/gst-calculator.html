@@ -30,7 +30,8 @@
     .stat{font-weight:700;color:var(--raj-royal)}
     .muted{color:#475569}
     .badge{display:inline-flex;padding:.35rem .6rem;border-radius:999px;font-weight:600}
-    .rate-btn.active{background:var(--raj-royal);color:#fff}
+    .rate-btn.active{background:var(--btn-primary,#4F46E5);color:#fff;border-color:var(--btn-primary,#4F46E5)}
+    .supply-btn.active{background:var(--btn-primary,#4F46E5);color:#fff;border-color:var(--btn-primary,#4F46E5)}
     @media (prefers-reduced-motion:reduce){*{transition:none!important}}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
@@ -54,7 +55,7 @@
           </div>
         </div>
         <div class="mt-4 md:mt-0 md:ml-6 flex gap-3">
-          <button id="share-btn" type="button" class="px-4 py-2 bg-raj-royal text-white rounded-2xl">Share</button>
+          <button id="share-btn" type="button" class="btn btn-primary">Share</button>
         </div>
       </div>
     </header>
@@ -79,10 +80,10 @@
             <div>
               <label class="block text-sm font-medium">GST rate</label>
               <div class="mt-2 flex flex-wrap gap-2">
-                <button type="button" class="rate-btn active px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="5">5%</button>
-                <button type="button" class="rate-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="12">12%</button>
-                <button type="button" class="rate-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="18">18%</button>
-                <button type="button" class="rate-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-rate="28">28%</button>
+                <button type="button" class="btn btn-outline btn-sm rate-btn active" data-rate="5">5%</button>
+                <button type="button" class="btn btn-outline btn-sm rate-btn" data-rate="12">12%</button>
+                <button type="button" class="btn btn-outline btn-sm rate-btn" data-rate="18">18%</button>
+                <button type="button" class="btn btn-outline btn-sm rate-btn" data-rate="28">28%</button>
               </div>
               <div class="mt-2">
                 <label for="custom-rate" class="block text-xs muted">Or enter a custom rate (%)</label>
@@ -93,14 +94,14 @@
             <div>
               <label class="block text-sm font-medium">Supply type</label>
               <div class="mt-2 flex flex-wrap gap-2">
-                <button type="button" class="supply-btn active px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-supply="intra">Intra-state (CGST + SGST)</button>
-                <button type="button" class="supply-btn px-4 py-2 rounded-2xl border border-slate-200 bg-white text-sm font-semibold" data-supply="inter">Inter-state (IGST)</button>
+                <button type="button" class="btn btn-outline btn-sm supply-btn active" data-supply="intra">Intra-state (CGST + SGST)</button>
+                <button type="button" class="btn btn-outline btn-sm supply-btn" data-supply="inter">Inter-state (IGST)</button>
               </div>
             </div>
 
             <div class="flex gap-3">
-              <button id="calc-btn" type="button" class="px-5 py-3 bg-raj-royal text-white rounded-2xl font-semibold">Calculate</button>
-              <button id="reset-btn" type="button" class="px-5 py-3 card font-semibold">Reset</button>
+              <button id="calc-btn" type="button" class="btn btn-primary">Calculate</button>
+              <button id="reset-btn" type="button" class="btn btn-outline">Reset</button>
             </div>
           </form>
         </div>
@@ -266,8 +267,8 @@
       html.push('</div>');
 
       html.push('<div class="mt-4 flex gap-2">');
-      html.push('<button id="share-result" class="px-3 py-2 bg-raj-royal text-white rounded-2xl">Share</button>');
-      html.push('<button id="copy-result" class="px-3 py-2 card font-semibold">Copy</button>');
+      html.push('<button id="share-result" class="btn btn-primary btn-sm">Share</button>');
+      html.push('<button id="copy-result" class="btn btn-outline btn-sm">Copy</button>');
       html.push('</div>');
 
       resultContent.innerHTML = html.join('');
