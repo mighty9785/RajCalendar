@@ -127,3 +127,63 @@ body {
     min-height: 280px;
   }
 }
+
+/* ==========================================================
+   AdSense — CLS-safe ad containers
+   Fixed min-heights reserve layout space before the ad script
+   loads, so units never cause a Cumulative Layout Shift.
+   ========================================================== */
+.ad-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 1.5rem auto;
+  background: #f8f8f8;
+  border: 1px solid var(--border);
+  contain: layout;
+}
+
+.ad-slot .adsbygoogle {
+  width: 100%;
+}
+
+.ad-slot--relaxed {
+  min-height: 250px;
+}
+
+.ad-slot--in-article {
+  min-height: 280px;
+  max-width: 800px;
+}
+
+.ad-slot--auto {
+  min-height: 250px;
+}
+
+.ad-slot--anchor {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  min-height: 60px;
+  margin: 0;
+  background: #fff;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  display: none; /* shown only on mobile, see media query below */
+}
+
+@media (max-width: 767px) {
+  .ad-slot--anchor {
+    display: flex;
+  }
+  /* reserve space at the bottom of the viewport so the anchor
+     ad never covers footer/CTA content */
+  body {
+    padding-bottom: 60px;
+  }
+}
