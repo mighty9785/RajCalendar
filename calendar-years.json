@@ -1,0 +1,28 @@
+{
+  "years": [
+    {
+      "year": 2026,
+      "pdf": "Pdf/RajsathanGovernmentCalender2026.pdf",
+      "images": [
+        "assets/January_ljqasq.jpg",
+        "assets/February_qns3hz.jpg",
+        "assets/March_vcviun.jpg",
+        "assets/April_h24isb.jpg",
+        "assets/May_ubfdl5.jpg",
+        "assets/June_itpj55.jpg",
+        "assets/July_py200g.jpg",
+        "assets/August_r4zquf.jpg",
+        "assets/September_w3zawe.jpg",
+        "assets/October_xrnpyg.jpg",
+        "assets/November_tbqubv.jpg",
+        "assets/December_jyyjh6.jpg"
+      ]
+    },
+    {
+      "year": 2027,
+      "assets": "assets/2027",
+      "imagePrefix": "Rajasthan_Calendar_2027_",
+      "pdf": "assets/2027/Rajasthan_Calendar_2027.pdf"
+    }
+  ]
+}

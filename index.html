@@ -9,7 +9,7 @@
     <!-- SEO Meta Tags -->
     <title>Rajasthan Government Calendar 2026 - Official Holidays & Dates</title>
     <meta name="description" content="Complete Rajasthan Government Calendar 2026 with 31 gazetted public holidays & 19 restricted holidays. Interactive month-wise slider & free PDF download in Hindi & English.">
-    <meta name="keywords" content="Rajasthan government calendar 2026, Rajasthan holidays 2026, Rajasthan public holidays, Rajasthan official calendar, Rajasthan calendar PDF, rajasthan gazetted holidays, government holidays rajasthan">
+    <meta name="keywords" content="Rajasthan government calendar 2026, Rajasthan Calendar 2027, Rajasthan Government Calendar 2027, Rajasthan Holiday Calendar 2027, Rajasthan holidays, Rajasthan public holidays, Rajasthan official calendar, Rajasthan calendar PDF, Rajasthan gazetted holidays">
     <meta name="author" content="Rajasthan Calendar Portal">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="language" content="English">
@@ -328,7 +328,12 @@
 
             <div class="text-center mb-6">
                 <span class="inline-block py-1 px-3 rounded-full bg-orange-100 text-raj-pink text-xs font-bold tracking-wider mb-2 uppercase">Official 2026 Release</span>
-                <h1 class="text-2xl md:text-4xl font-bold text-gray-900">
+                <div class="mb-3 flex flex-wrap items-center justify-center gap-2">
+                    <label for="calendar-year-select" class="text-sm font-semibold text-gray-700">Calendar year:</label>
+                    <select id="calendar-year-select" data-year-select class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm" aria-label="Select calendar year"></select>
+                </div>
+                <p id="calendar-load-error" hidden role="alert" class="mb-3 text-sm text-red-700"></p>
+                <h1 id="calendar-heading" class="text-2xl md:text-4xl font-bold text-gray-900">
                     Rajasthan Government Calendar 2026 – Official Holidays & Dates
                 </h1>
             </div>
@@ -410,7 +415,7 @@
     <main id="calendar-grid" class="py-16 bg-white relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-gray-900 font-hindi">Browse All 12 Months – Rajasthan Calendar 2026</h2>
+                <h2 id="calendar-grid-heading" class="text-3xl font-bold text-gray-900 font-hindi">Browse All 12 Months – Rajasthan Calendar 2026</h2>
                 <div class="w-20 h-1 bg-raj-pink mx-auto mt-4 rounded-full"></div>
             </div>
 
@@ -418,51 +423,51 @@
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
                 <!-- Using Loop Logic Simplicity for Static File -->
                 <button onclick="scrollToSlide(0)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/January_ljqasq.jpg" class="w-full h-full object-cover" alt="Jan Thumbnail">
+                    <img src="assets/January_ljqasq.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar January 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">January</div>
                 </button>
                 <button onclick="scrollToSlide(1)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/February_qns3hz.jpg" class="w-full h-full object-cover" alt="Feb Thumbnail">
+                    <img src="assets/February_qns3hz.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar February 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">February</div>
                 </button>
                  <button onclick="scrollToSlide(2)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/March_vcviun.jpg" class="w-full h-full object-cover" alt="Mar Thumbnail">
+                    <img src="assets/March_vcviun.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar March 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">March</div>
                 </button>
                 <button onclick="scrollToSlide(3)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/April_h24isb.jpg" class="w-full h-full object-cover" alt="Apr Thumbnail">
+                    <img src="assets/April_h24isb.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar April 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">April</div>
                 </button>
                  <button onclick="scrollToSlide(4)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/May_ubfdl5.jpg" class="w-full h-full object-cover" alt="May Thumbnail">
+                    <img src="assets/May_ubfdl5.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar May 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">May</div>
                 </button>
                 <button onclick="scrollToSlide(5)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/June_itpj55.jpg" class="w-full h-full object-cover" alt="Jun Thumbnail">
+                    <img src="assets/June_itpj55.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar June 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">June</div>
                 </button>
                  <button onclick="scrollToSlide(6)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/July_py200g.jpg" class="w-full h-full object-cover" alt="Jul Thumbnail">
+                    <img src="assets/July_py200g.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar July 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">July</div>
                 </button>
                 <button onclick="scrollToSlide(7)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/August_r4zquf.jpg" class="w-full h-full object-cover" alt="Aug Thumbnail">
+                    <img src="assets/August_r4zquf.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar August 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">August</div>
                 </button>
                  <button onclick="scrollToSlide(8)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/September_w3zawe.jpg" class="w-full h-full object-cover" alt="Sep Thumbnail">
+                    <img src="assets/September_w3zawe.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar September 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">September</div>
                 </button>
                 <button onclick="scrollToSlide(9)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/October_xrnpyg.jpg" class="w-full h-full object-cover" alt="Oct Thumbnail">
+                    <img src="assets/October_xrnpyg.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar October 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">October</div>
                 </button>
                  <button onclick="scrollToSlide(10)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/November_tbqubv.jpg" class="w-full h-full object-cover" alt="Nov Thumbnail">
+                    <img src="assets/November_tbqubv.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar November 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">November</div>
                 </button>
                 <button onclick="scrollToSlide(11)" class="group relative aspect-[3/4] overflow-hidden rounded-lg shadow-sm hover:shadow-lg transition-all border border-gray-100">
-                    <img src="assets/December_jyyjh6.jpg" class="w-full h-full object-cover" alt="Dec Thumbnail">
+                    <img src="assets/December_jyyjh6.jpg" class="w-full h-full object-cover" alt="Rajasthan Calendar December 2026 thumbnail" loading="lazy" decoding="async">
                     <div class="absolute bottom-0 w-full bg-black/60 text-white text-center py-1 text-sm font-bold">December</div>
                 </button>
             </div>
@@ -656,6 +661,7 @@
     <div id="footer-container"></div>
 
     <!-- Scripts -->
+    <script src="js/calendar.js"></script>
     <script>
         // Initialize Icons
         lucide.createIcons();

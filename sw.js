@@ -9,7 +9,7 @@
 // visits. Delete this file (and its <script> registration, if any) entirely
 // if you don't need offline/precache support.
 
-const CACHE_NAME = 'rajcalendar-v1';
+const CACHE_NAME = 'rajcalendar-v2';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
@@ -48,7 +48,21 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
-  );
+  const requestUrl = new URL(event.request.url);
+  if (requestUrl.origin !== self.location.origin || event.request.method !== 'GET') {
+    return;
+  }
+
+  if (/\.(?:avif|gif|jpe?g|png|pdf|svg|webp|css|js)$/i.test(requestUrl.pathname)) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async (cache) => {
+        const cached = await cache.match(event.request);
+        if (cached) return cached;
+
+        const response = await fetch(event.request);
+        if (response.ok) await cache.put(event.request, response.clone());
+        return response;
+      })
+    );
+  }
 });
