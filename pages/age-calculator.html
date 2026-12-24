@@ -1,13 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7563457181497151" crossorigin="anonymous"></script>
-   
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Age Calculator Online — Calculate Age from DOB | RajCalendar</title>
   <meta name="description" content="Free Age Calculator — calculate current age, difference between dates, birthday countdown, zodiac, birthstone, retirement estimate and more. Fast, private, and mobile-friendly tool by RajCalendar.">
-  <meta name="keywords" content="Age Calculator, Age Calculator Online, Online Age Calculator, Calculate Age, Date of Birth Calculator, Age Calculator by Date of Birth, Age Difference Calculator, Birthday Countdown, Age Calculator 2026">
   <meta name="author" content="Rajasthan Calendar">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://rajcalendar.in/pages/age-calculator.html">
@@ -20,9 +18,10 @@
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:title" content="Age Calculator Online — Calculate Age from DOB | RajCalendar">
   <meta property="twitter:description" content="Free Age Calculator — calculate current age, difference between dates, birthday countdown, zodiac, birthstone, retirement estimate and more.">
-  <link rel="icon" href="/assets/favicon.ico">
-  <link rel="stylesheet" href="../styles.css">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/assets/calendar.svg">
+  <link rel="stylesheet" href="/assets/utilities.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/site.css">
   <style>
     :root{--raj-royal:#1e3a8a;--raj-pink:#e11d48;--raj-gold:#d4af37;--raj-sand:#f8f3ea}
     body{font-family:Inter, Noto Sans, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--raj-sand); color:#0f172a}
@@ -34,12 +33,53 @@
     @media (prefers-reduced-motion:reduce){*{transition:none!important}}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
-  <script src="../js/ads.js"></script>
+  <script defer src="../js/ads.js"></script>
+<noscript><style>#rc-menu{display:none}.rc-head #site-nav{display:block;position:static;max-height:none;box-shadow:none}</style></noscript>
 </head>
 <body class="site-shell bg-raj-sand text-emi-800">
-  <a class="sr-only" href="#main">Skip to content</a>
-  <div id="header-container"></div>
-  <main id="main" class="max-w-6xl mx-auto p-4 sm:p-6 lg:p-10">
+  <div id="header-container">
+<a class="rc-skip" href="#main">Skip to content</a>
+<header class="rc-head">
+  <div class="rc-wrap">
+    <a class="rc-brand" href="/" aria-label="RajGovCalendar home">
+      <img src="/assets/calendar.svg" width="36" height="36" alt="">RajGov<span>Calendar</span>
+    </a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <details><summary>Calendars</summary><div>
+        <a href="/calendar/2027/">Calendar 2027</a>
+        <a href="/calendar/2026/">Calendar 2026</a>
+        <a href="/#slider-section">Current month</a>
+      </div></details>
+      <details><summary>Holidays</summary><div>
+        <a href="/calendar/2027/#holidays">2027 holiday list</a>
+        <a href="/calendar/2026/#holidays">2026 holiday list</a>
+        <a href="/pages/holidays-guide.html">Holiday guide</a>
+      </div></details>
+      <details><summary>Exam papers</summary><div>
+        <a href="/articles/rajasthan-rpsc-old-exam-papers.html">RPSC papers</a>
+        <a href="/articles/rssb-rajasthan-old-exam-papers.html">RSSB papers</a>
+      </div></details>
+      <details><summary>Tools</summary><div>
+        <a href="/pages/utility-tools.html">All tools</a>
+        <a href="/pages/age-calculator.html">Age calculator</a>
+        <a href="/pages/gst-calculator.html">GST calculator</a>
+        <a href="/pages/emi-calculator.html">EMI calculator</a>
+        <a href="/pages/qr-code-generator.html">QR code generator</a>
+      </div></details>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <a href="/assets/2027/Rajasthan_Calendar_2027.pdf" data-pdf class="rc-primary" download>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>Calendar</span> PDF
+    </a>
+    <button id="rc-menu" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+</div><!-- end shared header -->
+  <main id="main" class="w-full max-w-6xl mx-auto p-4 sm:p-6 lg:p-10">
     <nav aria-label="Breadcrumb" class="mb-4 text-sm muted"><ol class="flex items-center gap-2"><li><a href="/" class="text-raj-royal font-semibold">Home</a></li><li aria-hidden> / </li><li>Age Calculator</li></ol></nav>
 
     <header class="card p-6 md:p-8 mb-6">
@@ -69,9 +109,9 @@
           <div class="mt-4 grid sm:grid-cols-2 gap-2">
             <button class="mode-btn p-3 card text-left" data-mode="current">Date of Birth → Current Age</button>
             <button class="mode-btn p-3 card text-left" data-mode="ondate">DOB → Age on Date</button>
-            <button class="mode-btn p-3 card text-left" data-mode="diff">Difference Between Dates</button>
+            <button class="mode-btn p-3 card text-left" id="diff" data-mode="diff">Difference Between Dates</button>
             <button class="mode-btn p-3 card text-left" data-mode="persons">Age Difference (2 people)</button>
-            <button class="mode-btn p-3 card text-left" data-mode="retire">Retirement Estimate</button>
+            <button class="mode-btn p-3 card text-left" id="retire" data-mode="retire">Retirement Estimate</button>
             <button class="mode-btn p-3 card text-left" data-mode="countdown">Birthday Countdown</button>
           </div>
 
@@ -110,7 +150,7 @@
               </div>
             </div>
 
-            <div class="flex gap-3 mt-2">
+            <div class="flex flex-wrap gap-3 mt-2">
               <button id="calculate-btn" type="button" class="btn btn-primary">Calculate</button>
               <button id="reset-btn" type="reset" class="btn btn-outline">Reset</button>
               <button id="copy-btn" type="button" class="btn btn-outline">Copy Result</button>
@@ -123,12 +163,10 @@
         <div class="card p-5 md:p-6 mb-6">
           <h3 class="text-lg font-semibold">Advanced tools</h3>
           <div class="mt-3 grid gap-3 sm:grid-cols-2">
-            <a href="/pages/date-difference.html" class="p-3 card">Date Difference Calculator</a>
-            <a href="/pages/retirement-calculator.html" class="p-3 card">Retirement Calculator</a>
-            <a href="/pages/bmi-calculator.html" class="p-3 card">BMI Calculator</a>
+            <a href="#diff" class="p-3 card">Date Difference Calculator</a>
+            <a href="#retire" class="p-3 card">Retirement Calculator</a>
             <a href="/pages/emi-calculator.html" class="p-3 card">EMI Calculator</a>
-            <a href="/pages/holiday-calendar.html" class="p-3 card">Holiday Calendar</a>
-            <a href="/pages/working-days.html" class="p-3 card">Working Days Calculator</a>
+            <a href="/calendar/2027/#holidays" class="p-3 card">Holiday Calendar</a>
           </div>
         </div>
 
@@ -184,16 +222,28 @@
     <footer class="mt-8 text-sm muted">© RajCalendar — All calculations are local to your browser.</footer>
   </main>
 
-  <div id="footer-container"></div>
+  <div id="footer-container">
+<footer class="rc-foot">
+  <div class="rc-wrap">
+    <div><a class="rc-brand" href="/"><img src="/assets/calendar.svg" width="32" height="32" alt="">RajGov<span>Calendar</span></a>
+      <p>Independent guide to Rajasthan government calendars and holidays. Confirm changes with the relevant department.</p>
+    </div>
+    <div><strong>Calendars</strong><a href="/calendar/2027/">Calendar 2027</a>
+        <a href="/calendar/2026/">Calendar 2026</a><a href="/pages/holidays-guide.html">Holiday guide</a><a href="/pages/faq.html">FAQs</a></div>
+    <div><strong>Resources</strong><a href="/articles/">Articles</a><a href="/pages/utility-tools.html">Utility tools</a><a href="/articles/rajasthan-rpsc-old-exam-papers.html">RPSC papers</a><a href="/articles/rssb-rajasthan-old-exam-papers.html">RSSB papers</a></div>
+    <div><strong>About</strong><a href="/pages/about.html">About us</a><a href="/pages/contact.html">Contact</a><a href="/pages/privacy-policy.html">Privacy policy</a><a href="/pages/terms-conditions.html">Terms</a><a href="/pages/disclaimer.html">Disclaimer</a></div>
+  </div>
+</footer>
+</div><!-- end shared footer -->
 
-  <!-- JSON-LD: WebSite, WebPage, FAQPage, BreadcrumbList, Organization, SearchAction -->
+  <!-- JSON-LD: WebSite, WebPage, FAQPage, BreadcrumbList, Organization -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@graph":[
-      {"@type":"WebSite","@id":"https://rajcalendar.in/#website","url":"https://rajcalendar.in/","name":"Rajasthan Calendar","potentialAction":{"@type":"SearchAction","target":"https://rajcalendar.in/search?q={search_term_string}","query-input":"required name=search_term_string"}},
+      {"@type":"WebSite","@id":"https://rajcalendar.in/#website","url":"https://rajcalendar.in/","name":"Rajasthan Calendar"},
       {"@type":"WebPage","@id":"https://rajcalendar.in/pages/age-calculator.html#webpage","url":"https://rajcalendar.in/pages/age-calculator.html","name":"Age Calculator Online — Calculate Age from DOB | RajCalendar","description":"Free Age Calculator — calculate current age, birthday countdown, zodiac, birthstone, retirement estimate and more.","inLanguage":"en"},
-      {"@type":"Organization","@id":"https://rajcalendar.in/#org","name":"Rajasthan Calendar","url":"https://rajcalendar.in/","logo":{"@type":"ImageObject","url":"https://rajcalendar.in/assets/logo.png"}}
+      {"@type":"Organization","@id":"https://rajcalendar.in/#org","name":"Rajasthan Calendar","url":"https://rajcalendar.in/","logo":{"@type":"ImageObject","url":"https://rajcalendar.in/assets/calendar.svg"}}
     ]
   }
   </script>
@@ -248,7 +298,10 @@
     function nextBirthday(dob, ref){ const year = (ref.getMonth()>dob.getMonth() || (ref.getMonth()===dob.getMonth() && ref.getDate()>=dob.getDate()))? ref.getFullYear()+1 : ref.getFullYear(); const nb=new Date(year,dob.getMonth(),dob.getDate()); const days=Math.ceil((nb - new Date(ref.getFullYear(),ref.getMonth(),ref.getDate()))/86400000); return {nextBirthday:nb,daysRemaining:days,weekday:nb.toLocaleString('en-IN',{weekday:'long'})}; }
 
     // Main UI
-    const modes = document.querySelectorAll('.mode-btn'); let activeMode='current'; modes.forEach(btn=>{btn.addEventListener('click',()=>{modes.forEach(b=>b.classList.remove('ring-2','ring-blue-100')); btn.classList.add('ring-2','ring-blue-100'); activeMode=btn.dataset.mode;}});
+    document.querySelectorAll('a[href="#diff"], a[href="#retire"]').forEach(a => {
+      a.addEventListener('click', () => document.querySelector(a.hash).click());
+    });
+    const modes = document.querySelectorAll('.mode-btn'); let activeMode='current'; modes.forEach(btn=>{btn.addEventListener('click',()=>{modes.forEach(b=>b.classList.remove('ring-2','ring-blue-100')); btn.classList.add('ring-2','ring-blue-100'); activeMode=btn.dataset.mode;});});
 
     const dobEl=$('dob'), refEl=$('refdate'), genderEl=$('gender'), countryEl=$('country'), retireAgeEl=$('retire-age');
     const calculateBtn=$('calculate-btn'), resetBtn=$('reset-btn'), resultContent=$('result-content'), copyBtn=$('copy-btn');

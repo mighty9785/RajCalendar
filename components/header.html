@@ -1,89 +1,38 @@
-<header class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-sm border-b border-orange-100 shadow-sm relative">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center py-4">
-      <a href="/" class="flex items-center space-x-2">
-        <div class="w-8 h-8 rounded-full flex items-center justify-center overflow-hidden p-1">
-          <img
-            src="assets/Governmentlogo_rjlhm1.png"
-            alt="Satyameva Jayate Emblem"
-            class="w-full h-full object-contain"
-          >
-        </div>
-        <span class="font-bold text-lg md:text-xl text-raj-royal tracking-tight">RajGov<span class="text-raj-pink">Calendar</span></span>
-      </a>
-
-      <!-- DESKTOP NAV -->
-      <div class="hidden md:flex items-center space-x-6 text-sm font-semibold">
-        <a href="index.html#slider-section" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Current Month</a>
-        <a href="pages/holidays-guide.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Holiday Guide</a>
-        <a href="calendar/2027/" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Rajasthan Calendar 2027</a>
-        <a href="articles/index.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Articles</a>
-
-        <!-- Exam Papers Dropdown -->
-        <div class="relative" id="desktop-papers-dropdown">
-          <button type="button" id="desktop-papers-btn" class="nav-link text-gray-600 hover:text-raj-pink transition-colors flex items-center gap-1 cursor-pointer">
-            Exam Papers
-            <svg class="w-3.5 h-3.5 transition-transform duration-200" id="desktop-papers-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
-          </button>
-          <div id="desktop-papers-menu" class="hidden absolute left-0 top-full mt-2 w-56 bg-white border border-gray-200 rounded-xl shadow-lg py-1 z-50">
-            <a href="articles/rajasthan-rpsc-old-exam-papers.html" data-nav-link class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-raj-pink hover:text-white transition-colors rounded-t-xl">
-              <i class="fa-solid fa-landmark w-5 text-center text-raj-pink hover:text-white transition-colors"></i>
-              <span>RPSC Papers</span>
-            </a>
-            <a href="articles/rssb-rajasthan-old-exam-papers.html" data-nav-link class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-raj-pink hover:text-white transition-colors rounded-b-xl">
-              <i class="fa-solid fa-building-columns w-5 text-center text-raj-pink hover:text-white transition-colors"></i>
-              <span>RSSB Papers</span>
-            </a>
-          </div>
-        </div>
-
-        <a href="pages/utility-tools.html" data-nav-link class="nav-link text-gray-600 hover:text-raj-pink transition-colors">Utility Tools</a>
-        <a href="Pdf/RajsathanGovernmentCalender2026.pdf" data-calendar-pdf class="px-4 py-2 bg-raj-royal text-white rounded-lg hover:bg-raj-royal transition-colors shadow-md" target="_blank" rel="noopener noreferrer">Download PDF</a>
-      </div>
-
-      <button id="mobile-menu-btn" class="md:hidden text-gray-600 hover:text-raj-pink focus:outline-none" aria-label="Toggle navigation" type="button">
-        <span class="text-2xl leading-none" aria-hidden="true">☰</span>
-      </button>
-    </div>
-  </div>
-
-  <!-- MOBILE MENU -->
-  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute left-0 top-full w-full shadow-lg z-50">
-    <div class="flex flex-col px-4 py-4 space-y-4 font-medium">
-      <a href="index.html#slider-section" data-nav-link class="block text-gray-600 hover:text-raj-pink">Current Month</a>
-      <a href="index.html#calendar-grid" data-nav-link class="block text-gray-600 hover:text-raj-pink">All Months</a>
-      <a href="index.html#holidays" data-nav-link class="block text-gray-600 hover:text-raj-pink">Holidays</a>
-      <a href="pages/holidays-guide.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Holiday Guide</a>
-      <a href="calendar/2027/" data-nav-link class="block text-gray-600 hover:text-raj-pink">Rajasthan Calendar 2027</a>
-      <a href="articles/index.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Articles</a>
-
-      <!-- Exam Papers Accordion -->
-      <div>
-        <button type="button" id="mobile-papers-btn" class="w-full flex items-center justify-between text-gray-600 hover:text-raj-pink transition-colors cursor-pointer">
-          <span>Exam Papers</span>
-          <svg class="w-4 h-4 transition-transform duration-200" id="mobile-papers-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
-        </button>
-        <div id="mobile-papers-submenu" class="hidden mt-2 ml-4 border-l-2 border-gray-100 pl-3 space-y-1">
-          <a href="articles/rajasthan-rpsc-old-exam-papers.html" data-nav-link class="flex items-center gap-2.5 py-2 text-sm text-gray-500 hover:text-raj-pink transition-colors">
-            <i class="fa-solid fa-landmark w-4 text-center text-gray-400"></i>
-            <span>RPSC Papers</span>
-          </a>
-          <a href="articles/rssb-rajasthan-old-exam-papers.html" data-nav-link class="flex items-center gap-2.5 py-2 text-sm text-gray-500 hover:text-raj-pink transition-colors">
-            <i class="fa-solid fa-building-columns w-4 text-center text-gray-400"></i>
-            <span>RSSB Papers</span>
-          </a>
-        </div>
-      </div>
-
-      <a href="pages/faq.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">FAQ</a>
-      <a href="pages/about.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">About</a>
-      <a href="pages/utility-tools.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Utility Tools</a>
-      <a href="pages/qr-code-generator.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">QR Generator</a>
-      <a href="pages/age-calculator.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">Age Calculator</a>
-      <a href="pages/emi-calculator.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">EMI Calculator</a>
-      <a href="pages/gst-calculator.html" data-nav-link class="block text-gray-600 hover:text-raj-pink">GST Calculator</a>
-      <a href="Pdf/RajsathanGovernmentCalender2026.pdf" data-calendar-pdf class="block text-center w-full py-2 bg-raj-pink text-white rounded-lg" target="_blank" rel="noopener noreferrer">Download PDF</a>
-    </div>
+<a class="rc-skip" href="#content">Skip to content</a>
+<header class="rc-head">
+  <div class="rc-wrap">
+    <a class="rc-brand" href="/" aria-label="RajGovCalendar home">
+      <img src="/assets/calendar.svg" width="36" height="36" alt="">RajGov<span>Calendar</span>
+    </a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <details><summary>Calendars</summary><div>
+        {{CALENDARS}}
+        <a href="/#slider-section">Current month</a>
+      </div></details>
+      <details><summary>Holidays</summary><div>
+        {{HOLIDAYS}}
+        <a href="/pages/holidays-guide.html">Holiday guide</a>
+      </div></details>
+      <details><summary>Exam papers</summary><div>
+        <a href="/articles/rajasthan-rpsc-old-exam-papers.html">RPSC papers</a>
+        <a href="/articles/rssb-rajasthan-old-exam-papers.html">RSSB papers</a>
+      </div></details>
+      <details><summary>Tools</summary><div>
+        <a href="/pages/utility-tools.html">All tools</a>
+        <a href="/pages/age-calculator.html">Age calculator</a>
+        <a href="/pages/gst-calculator.html">GST calculator</a>
+        <a href="/pages/emi-calculator.html">EMI calculator</a>
+        <a href="/pages/qr-code-generator.html">QR code generator</a>
+      </div></details>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <a href="{{PDF}}" data-pdf class="rc-primary" download>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>{{ACTION}}</span> PDF
+    </a>
+    <button id="rc-menu" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
   </div>
 </header>
-

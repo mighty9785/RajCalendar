@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 680 180" fill="none">
+ <defs>
+  <linearGradient id="sand"><stop stop-color="#ffedd6" stop-opacity="0"/><stop offset=".26" stop-color="#f6bb96"/><stop offset="1" stop-color="#f8bb92" stop-opacity=".4"/></linearGradient>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffae50"/><stop offset="1" stop-color="#ffda83"/></linearGradient>
+  <pattern id="arches" width="12" height="17" patternUnits="userSpaceOnUse">
+   <path fill="#f5ad87" d="M0 0h12v17H0z"/><path d="M2 16V6Q2 3 6 2Q10 3 10 6V16" fill="#c26e61" stroke="#ffddb3" stroke-width="1.4"/>
+  </pattern>
+  <g id="balcony">
+   <path d="M-12 0h24v-24h-24z" fill="#f18e6b" stroke="#ae5552"/>
+   <path d="M-9-2v-12q-2-3 1-4q1-3 3-2q2-3 5-3q3 0 5 3q2-1 3 2q3 1 1 4V-2Z" fill="#ac5052" stroke="#ffce9e" stroke-width="1.5"/>
+   <path d="M-4-2v-18M4-2v-18" stroke="#ffba8d" stroke-width="2"/>
+   <path d="M-15-23h30l-4-4h-22zM-14 0H14l-3-5h-22Z" fill="#ffa378" stroke="#b75950"/>
+   <path d="M-12-24h24M-11-2h22" stroke="#ffdfad" stroke-width="1.5"/>
+  </g>
+  <g id="dome">
+   <path d="M-14 0q-2-10 9-14l5-4 5 4q11 4 9 14" fill="#ec8466" stroke="#ad5554" stroke-width="1.2"/>
+   <path d="M-9 0q0-12 9-17Q9-12 9 0M0 0v-16" stroke="#ffca94"/>
+   <path d="M0-16v-10" stroke="#9e504b" stroke-width="1.5"/><circle cy="-20" r="2" fill="#d26450"/>
+  </g>
+  <g id="tower">
+   <path fill="#d76859" stroke="#b55650" d="M-17 0v-90h34V0"/>
+   <use xlink:href="#balcony" y="-1"/><use xlink:href="#balcony" y="-31"/><use xlink:href="#balcony" y="-61"/>
+   <use xlink:href="#dome" y="-88"/>
+   <path d="M-19-87h38M-18-58h36M-18-28h36M-16-86v86M16-86v86" stroke="#ffc89a" stroke-width="2"/>
+   <path d="M-18-86v86M18-86v86M-20-89h40" stroke="#b6524e" stroke-width="1.6"/>
+  </g>
+  <g id="wing">
+   <path d="M-155 0v-38h37v-29h41v-26h40v-19H0V0" fill="url(#arches)" stroke="#b05d56" stroke-width="2"/>
+   <use xlink:href="#tower" x="-137" y="58"/><use xlink:href="#tower" x="-97" y="31"/><use xlink:href="#tower" x="-57" y="5"/><use xlink:href="#tower" x="-18" y="-13"/>
+   <path d="M-154-2H0m-112-28H0m-75-29H0" stroke="#99474b" stroke-width="2"/>
+  </g>
+  <g id="chhatri">
+   <use xlink:href="#dome" y="-22"/>
+   <path d="M-15-20h30M-11-19V0M0-19V0M11-19V0M-16 0h32" stroke="#b4625a" stroke-width="3"/>
+  </g>
+  <g id="tree" fill="#ad5c58"><path d="M0 0l-2-23-7-10 9 7 8-8-6 13L4 0Z"/><circle r="10" cy="-32"/><circle r="8" cx="8" cy="-27"/><circle r="7" cx="-9" cy="-28"/></g>
+ </defs>
+ <circle cx="256" cy="91" r="65" fill="url(#sky)"/>
+ <g stroke="#fff6e9" stroke-width="3" stroke-linecap="round"><path d="M142 68h99m-79 8h46m53-16h65m-35-9h95m120 25h78m-24-7h31"/></g>
+ <path d="M0 178q53-4 117-48t111-19q63 9 104-15t86 0q35 8 86-32t84-3q63 29 92 17v102H0Z" fill="url(#sand)" opacity=".57"/>
+ <path d="M53 180q65-28 109-35t82-29q82-41 126 9t136-3q68-29 98-18t76 24v52" fill="url(#sand)"/>
+ <g stroke="#c0806f" stroke-width="2.4" stroke-linecap="round">
+  <path d="M108 82q6-1 10 4 2-6 8-6m17-18q6 0 9 5 2-6 10-8m-8 34q4-1 7 3 2-4 7-6m174-53q6-2 10 4 1-6 8-7m202 1q5-2 9 3 3-6 8-7"/>
+ </g>
+ <g fill="#dc8c73">
+  <path d="M100 180v-7h22v-10h10v-21h19v12h18v-16h17v19h19v-21h12v-8h29v27h19v25M482 180v-57h38v-16h20v13h19V91h19v-8h29v9h7v12h9v9h13v67"/>
+  <path d="M545 121h94v59h-94z" fill="url(#arches)"/>
+  <use xlink:href="#chhatri" transform="translate(140 142) scale(.58)"/><use xlink:href="#chhatri" transform="translate(230 128) scale(.8)"/>
+  <use xlink:href="#chhatri" transform="translate(591 84) scale(.8)"/>
+ </g>
+ <g transform="translate(391 180)">
+  <use xlink:href="#wing"/><use xlink:href="#wing" transform="scale(-1 1)"/>
+  <use xlink:href="#tower" transform="translate(0 -24) scale(1.14)"/>
+  <path d="M-151-26h302V0h-302Z" fill="url(#arches)"/>
+  <path d="M-154-27h308m-306 4h304" stroke="#ba5954" stroke-width="2"/>
+  <path d="M-29 0v-42h58V0M-34-42h68l-7-6h-54Z" fill="#f68d68" stroke="#ac504c" stroke-width="2"/>
+  <path d="M-18 0v-19q0-6 6-6 0-4 6-6l6-5 6 5q6 2 6 6 6 0 6 6V0" fill="#934552" stroke="#ffd8a7" stroke-width="3"/>
+  <use xlink:href="#chhatri" transform="translate(-243 181) scale(1.01)"/><use xlink:href="#chhatri" transform="translate(155 181) scale(1.7)"/>
+  <use xlink:href="#tree" x="-278"/><use xlink:href="#tree" x="-210" y="16"/><use xlink:href="#tree" x="-173" y="7"/><use xlink:href="#tree" x="126" y="16"/><use xlink:href="#tree" x="191"/><use xlink:href="#tree" x="216" y="8"/>
+ </g>
+</svg>

@@ -1,141 +1,96 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://rajcalendar.in/</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/calendar/2026/</loc>
-    <lastmod>2026-12-24T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rajcalendar.in/calendar/2027/</loc>
-    <lastmod>2026-12-24T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Jan.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Feb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Mar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Apr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_May.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Jun.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Jul.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Aug.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Sep.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Oct.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Nov.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/2027/Rajasthan_Calendar_2027_Dec.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/holidays-guide.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/pages/faq.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/pages/about.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/articles/index.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/articles/rajasthan-ras-exam-2026-complete-guide.html</loc>
-    <lastmod>2026-07-09T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/articles/rajasthan-basic-computer-instructor-guide.html</loc>
-    <lastmod>2026-07-09T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/articles/rajasthan-holiday-planning-guide.html</loc>
-    <lastmod>2026-07-01T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/articles/official-holiday-types-explained.html</loc>
-    <lastmod>2026-06-20T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://rajcalendar.in/calendar/2026/</loc>
+    <image:image><image:loc>https://rajcalendar.in/assets/January_ljqasq.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/February_qns3hz.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/March_vcviun.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/April_h24isb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/May_ubfdl5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/June_itpj55.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/July_py200g.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/August_r4zquf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/September_w3zawe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/October_xrnpyg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/November_tbqubv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://rajcalendar.in/assets/December_jyyjh6.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://rajcalendar.in/articles/festival-calendar-tips.html</loc>
-    <lastmod>2026-05-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/utility-tools.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://rajcalendar.in/articles/</loc>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/qr-code-generator.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://rajcalendar.in/articles/official-holiday-types-explained.html</loc>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/age-calculator.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://rajcalendar.in/articles/rajasthan-basic-computer-instructor-guide.html</loc>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/emi-calculator.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://rajcalendar.in/articles/rajasthan-holiday-planning-guide.html</loc>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/gst-calculator.html</loc>
-    <lastmod>2026-08-26T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/pages/contact.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://rajcalendar.in/pages/privacy-policy.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://rajcalendar.in/articles/rajasthan-ras-exam-2026-complete-guide.html</loc>
   </url>
   <url>
     <loc>https://rajcalendar.in/articles/rajasthan-rpsc-old-exam-papers.html</loc>
-    <lastmod>2026-08-26T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rajcalendar.in/articles/rssb-rajasthan-old-exam-papers.html</loc>
-    <lastmod>2026-08-26T00:00:00Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rajcalendar.in/pages/terms-conditions.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://rajcalendar.in/pages/about.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/age-calculator.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/contact.html</loc>
   </url>
   <url>
     <loc>https://rajcalendar.in/pages/disclaimer.html</loc>
-    <lastmod>2026-08-25T00:00:00Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/emi-calculator.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/faq.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/gst-calculator.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/holidays-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/privacy-policy.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/qr-code-generator.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/terms-conditions.html</loc>
+  </url>
+  <url>
+    <loc>https://rajcalendar.in/pages/utility-tools.html</loc>
   </url>
 </urlset>

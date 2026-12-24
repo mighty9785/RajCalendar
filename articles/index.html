@@ -11,17 +11,62 @@
   <meta property="og:description" content="Browse practical articles about Rajasthan holidays, planning tips, and official calendar guidance.">
   <meta property="og:image" content="https://rajcalendar.in/assets/January_ljqasq.jpg">
   <meta property="twitter:card" content="summary_large_image">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/assets/calendar.svg">
+  <link rel="stylesheet" href="/assets/utilities.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/site.css">
   <style>
     .article-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
     .article-card:hover { transform: translateY(-2px); }
   </style>
-  <script src="../js/ads.js"></script>
+  <script defer src="../js/ads.js"></script>
+<noscript><style>#rc-menu{display:none}.rc-head #site-nav{display:block;position:static;max-height:none;box-shadow:none}</style></noscript>
 </head>
 <body class="bg-raj-sand text-gray-800 font-sans min-h-screen flex flex-col">
-  <div id="header-container"></div>
+  <div id="header-container">
+<a class="rc-skip" href="#content">Skip to content</a>
+<header class="rc-head">
+  <div class="rc-wrap">
+    <a class="rc-brand" href="/" aria-label="RajGovCalendar home">
+      <img src="/assets/calendar.svg" width="36" height="36" alt="">RajGov<span>Calendar</span>
+    </a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <details><summary>Calendars</summary><div>
+        <a href="/calendar/2027/">Calendar 2027</a>
+        <a href="/calendar/2026/">Calendar 2026</a>
+        <a href="/#slider-section">Current month</a>
+      </div></details>
+      <details><summary>Holidays</summary><div>
+        <a href="/calendar/2027/#holidays">2027 holiday list</a>
+        <a href="/calendar/2026/#holidays">2026 holiday list</a>
+        <a href="/pages/holidays-guide.html">Holiday guide</a>
+      </div></details>
+      <details><summary>Exam papers</summary><div>
+        <a href="/articles/rajasthan-rpsc-old-exam-papers.html">RPSC papers</a>
+        <a href="/articles/rssb-rajasthan-old-exam-papers.html">RSSB papers</a>
+      </div></details>
+      <details><summary>Tools</summary><div>
+        <a href="/pages/utility-tools.html">All tools</a>
+        <a href="/pages/age-calculator.html">Age calculator</a>
+        <a href="/pages/gst-calculator.html">GST calculator</a>
+        <a href="/pages/emi-calculator.html">EMI calculator</a>
+        <a href="/pages/qr-code-generator.html">QR code generator</a>
+      </div></details>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <a href="/assets/2027/Rajasthan_Calendar_2027.pdf" data-pdf class="rc-primary" download>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>Calendar</span> PDF
+    </a>
+    <button id="rc-menu" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+</div><!-- end shared header -->
 
-  <main class="flex-1 py-12 px-4 sm:px-6 lg:px-8">
+  <main id="content" class="flex-1 py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto">
       <div class="mb-8 text-center md:text-left">
         <p class="text-sm uppercase tracking-[0.25em] text-raj-pink font-semibold">Articles</p>
@@ -48,14 +93,63 @@
         </div>
       </div>
 
-      <div id="articles-grid" class="grid gap-6 md:grid-cols-2 xl:grid-cols-3"></div>
+      <div id="articles-grid" class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+<a class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
+      data-category="Government Jobs" data-date="2026-07-09" data-popular="1" href="/articles/rajasthan-basic-computer-instructor-guide.html">
+      <img src="/assets/previews/bci.webp" loading="lazy" alt="" width="640" height="300" class="w-full object-cover h-48">
+      <article class="p-6"><p class="text-sm text-raj-royal font-semibold">Government Jobs · 6 min read · 2026-07-09</p>
+      <h2 class="mt-3 text-xl font-bold">Rajasthan Basic Computer Instructor: Job Profile, Eligibility, Salary, and Career Guide</h2>
+      <p class="mt-3 text-gray-600">A complete guide to the Rajasthan Basic Computer Instructor role, including eligibility, responsibilities, salary, selection process, career growth, and required skills.</p><p class="mt-4 text-sm">By Admin</p></article>
+    </a>
+<a class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
+      data-category="Government Jobs" data-date="2026-07-09" data-popular="1" href="/articles/rajasthan-ras-exam-2026-complete-guide.html">
+      <img src="/assets/previews/ras.webp" loading="lazy" alt="" width="640" height="300" class="w-full object-cover h-48">
+      <article class="p-6"><p class="text-sm text-raj-royal font-semibold">Government Jobs · 5 min read · 2026-07-09</p>
+      <h2 class="mt-3 text-xl font-bold">Rajasthan RAS Exam 2026: Complete Guide to Eligibility, Syllabus, Exam Pattern, Salary, Promotion &amp; Preparation Strategy</h2>
+      <p class="mt-3 text-gray-600">Planning to appear for the Rajasthan RAS Exam 2026? This comprehensive guide covers everything you need to know, including eligibility criteria, exam pattern, detailed syllabus, selection process, salary structure, job profile, promotion opportunities, preparation tips, and frequently asked questions.</p><p class="mt-4 text-sm">By Manoj Das Swami</p></article>
+    </a>
+<a class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
+      data-category="Holiday Guide" data-date="2026-07-01" data-popular="0" href="/articles/rajasthan-holiday-planning-guide.html">
+      <img src="/assets/previews/January_ljqasq-small.webp" loading="lazy" alt="" width="640" height="300" class="w-full object-cover h-48">
+      <article class="p-6"><p class="text-sm text-raj-royal font-semibold">Holiday Guide · 4 min read · 2026-07-01</p>
+      <h2 class="mt-3 text-xl font-bold">How to Plan Around Rajasthan Government Holidays</h2>
+      <p class="mt-3 text-gray-600">A practical guide for families, businesses, and travelers who want to plan around public holidays in Rajasthan.</p><p class="mt-4 text-sm">By RajGov Calendar Team</p></article>
+    </a>
+<a class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
+      data-category="Holiday Guide" data-date="2026-06-20" data-popular="0" href="/articles/official-holiday-types-explained.html">
+      <img src="/assets/previews/February_qns3hz-small.webp" loading="lazy" alt="" width="640" height="300" class="w-full object-cover h-48">
+      <article class="p-6"><p class="text-sm text-raj-royal font-semibold">Holiday Guide · 3 min read · 2026-06-20</p>
+      <h2 class="mt-3 text-xl font-bold">Official Holiday Types Explained in Rajasthan</h2>
+      <p class="mt-3 text-gray-600">Understand the difference between gazetted holidays, restricted holidays, and other public observances in Rajasthan.</p><p class="mt-4 text-sm">By Priya Sharma</p></article>
+    </a>
+<a class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
+      data-category="Holiday Guide" data-date="2026-05-25" data-popular="0" href="/articles/festival-calendar-tips.html">
+      <img src="/assets/previews/March_vcviun-small.webp" loading="lazy" alt="" width="640" height="300" class="w-full object-cover h-48">
+      <article class="p-6"><p class="text-sm text-raj-royal font-semibold">Holiday Guide · 3 min read · 2026-05-25</p>
+      <h2 class="mt-3 text-xl font-bold">Festival Calendar Tips for Rajasthan Residents</h2>
+      <p class="mt-3 text-gray-600">Useful tips for reading the festival calendar and understanding which dates matter most for planning.</p><p class="mt-4 text-sm">By Ankit Verma</p></article>
+    </a>
+      </div>
+      <p id="no-articles" role="status" hidden>No articles match these filters.</p>
       <div class="mt-8 flex justify-center">
-        <button id="load-more-btn" class="hidden btn btn-primary btn-pill shadow-sm">Load More</button>
+        <button id="load-more-btn" class="btn btn-primary btn-pill shadow-sm" hidden>Load More</button>
       </div>
     </div>
   </main>
 
-  <div id="footer-container"></div>
+  <div id="footer-container">
+<footer class="rc-foot">
+  <div class="rc-wrap">
+    <div><a class="rc-brand" href="/"><img src="/assets/calendar.svg" width="32" height="32" alt="">RajGov<span>Calendar</span></a>
+      <p>Independent guide to Rajasthan government calendars and holidays. Confirm changes with the relevant department.</p>
+    </div>
+    <div><strong>Calendars</strong><a href="/calendar/2027/">Calendar 2027</a>
+        <a href="/calendar/2026/">Calendar 2026</a><a href="/pages/holidays-guide.html">Holiday guide</a><a href="/pages/faq.html">FAQs</a></div>
+    <div><strong>Resources</strong><a href="/articles/">Articles</a><a href="/pages/utility-tools.html">Utility tools</a><a href="/articles/rajasthan-rpsc-old-exam-papers.html">RPSC papers</a><a href="/articles/rssb-rajasthan-old-exam-papers.html">RSSB papers</a></div>
+    <div><strong>About</strong><a href="/pages/about.html">About us</a><a href="/pages/contact.html">Contact</a><a href="/pages/privacy-policy.html">Privacy policy</a><a href="/pages/terms-conditions.html">Terms</a><a href="/pages/disclaimer.html">Disclaimer</a></div>
+  </div>
+</footer>
+</div><!-- end shared footer -->
 
   <script src="../js/components.js"></script>
   <script src="../js/articles.js"></script>
