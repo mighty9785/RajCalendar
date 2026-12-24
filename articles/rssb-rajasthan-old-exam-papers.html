@@ -294,7 +294,7 @@ function rssbRenderTable(data, pp) {
   for (var i = 0; i < data.length; i++) {
     var p = data[i];
     var idx = (rssbPage - 1) * pp + i + 1;
-    var url = 'https://rssb.rajasthan.gov.in/Static/files/' + encodeURIComponent(p.file_name);
+    var url = 'https://rssb.rajasthan.gov.in/storage/questionpaper_item//' + encodeURIComponent(p.file_name);
     h += '<tr class="rssb-fade">';
     h += '<td class="px-4 py-3 text-gray-400 font-medium text-xs">' + idx + '</td>';
     h += '<td class="px-4 py-3"><span class="rssb-year-pill">' + rssbFmtDate(p.updated_at || p.created_at) + '</span></td>';
