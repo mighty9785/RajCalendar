@@ -1,7 +1,8 @@
 (function () {
   const pagePath = window.location.pathname.replace(/\\/g, '/');
   const pageDir = pagePath.substring(0, pagePath.lastIndexOf('/')) || '/';
-  const isNestedPage = pageDir === '/pages' || pageDir === '/articles' || pageDir.startsWith('/pages/') || pageDir.startsWith('/articles/');
+  const isNestedPage = pageDir === '/pages' || pageDir === '/articles' || pageDir === '/calendar' || pageDir.startsWith('/pages/') || pageDir.startsWith('/articles/') || pageDir.startsWith('/calendar/');
+  const rootPrefix = isNestedPage ? '../'.repeat(pageDir.split('/').filter(Boolean).length) : './';
 
   function getCurrentPagePath() {
     return pagePath === '/' ? '/index.html' : pagePath;
@@ -19,15 +20,15 @@
     const hashSuffix = hashPart ? `#${hashPart}` : '';
 
     if (!normalizedPath || normalizedPath === '/' || normalizedPath === 'index.html') {
-      return (isNestedPage ? '../index.html' : './index.html') + hashSuffix;
+      return rootPrefix + 'index.html' + hashSuffix;
     }
 
-    if (normalizedPath.startsWith('pages/') || normalizedPath.startsWith('articles/')) {
-      return (isNestedPage ? `../${normalizedPath}` : `./${normalizedPath}`) + hashSuffix;
+    if (normalizedPath.startsWith('pages/') || normalizedPath.startsWith('articles/') || normalizedPath.startsWith('calendar/')) {
+      return rootPrefix + normalizedPath + hashSuffix;
     }
 
     if (['components/', 'assets/', 'Pdf/', 'js/'].some((prefix) => normalizedPath.startsWith(prefix))) {
-      return (isNestedPage ? `../${normalizedPath}` : `./${normalizedPath}`) + hashSuffix;
+      return rootPrefix + normalizedPath + hashSuffix;
     }
 
     return normalizedPath + hashSuffix;
@@ -165,11 +166,17 @@
     const headerTarget = document.getElementById('header-container');
     const footerTarget = document.getElementById('footer-container');
 
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register(rootPrefix + 'sw.js').catch((error) => {
+        console.error('Service worker registration failed:', error);
+      });
+    }
+
     if (headerTarget) {
-      loadComponent('header-container', isNestedPage ? '../components/header.html' : 'components/header.html');
+      loadComponent('header-container', rootPrefix + 'components/header.html');
     }
     if (footerTarget) {
-      loadComponent('footer-container', isNestedPage ? '../components/footer.html' : 'components/footer.html');
+      loadComponent('footer-container', rootPrefix + 'components/footer.html');
     }
   });
 })();
